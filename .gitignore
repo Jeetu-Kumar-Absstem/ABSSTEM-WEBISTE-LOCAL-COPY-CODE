@@ -1,0 +1,88 @@
+
+# Sensitive WordPress configuration
+wordpress/wp-config.php
+wordpress/wp-config.php.*
+wordpress/.env
+wordpress/.env.*
+
+# Local database and backups
+database/
+backups/
+*.sql
+*.sql.gz
+*.sqlite
+*.db
+
+# WordPress uploads and generated files
+wordpress/wp-content/uploads/
+wordpress/wp-content/cache/
+wordpress/wp-content/upgrade/
+wordpress/wp-content/backup*/
+wordpress/wp-content/ai1wm-backups/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Dependencies and generated assets
+node_modules/
+vendor/
+dist/
+build/
+
+# Local IDE settings
+.vscode/
+
+# Sensitive WordPress configuration
+wordpress/wp-config.php
+wordpress/wp-config.php.*
+wordpress/.env
+wordpress/.env.*
+
+# Local database and backups
+database/
+backups/
+*.sql
+*.sql.gz
+*.sqlite
+*.db
+
+# WordPress uploads and generated files
+wordpress/wp-content/uploads/
+wordpress/wp-content/cache/
+wordpress/wp-content/upgrade/
+wordpress/wp-content/backup*/
+wordpress/wp-content/ai1wm-backups/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Dependencies and generated assets
+node_modules/
+vendor/
+dist/
+build/
+
+# Local IDE settings
+.vscode/
+
+# Large website backup
+wordpress/absstem-dec.zip
+
+# WordPress local configuration
+wp-config.php
+
+# Database backups
+*.sql
+*.sql.gz
+
+# Temporary files
+*.log
+*.tmp

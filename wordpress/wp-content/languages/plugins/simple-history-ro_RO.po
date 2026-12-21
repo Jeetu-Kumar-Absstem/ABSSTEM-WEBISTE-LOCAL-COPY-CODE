@@ -1,0 +1,4306 @@
+# Translation of Plugins - Simple History – Track, Log, and Audit WordPress Changes - Stable (latest release) in Romanian
+# This file is distributed under the same license as the Plugins - Simple History – Track, Log, and Audit WordPress Changes - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-09-09 15:31:51+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n == 0 || n % 100 >= 2 && n % 100 <= 19) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: ro\n"
+"Project-Id-Version: Plugins - Simple History – Track, Log, and Audit WordPress Changes - Stable (latest release)\n"
+
+#: templates/settings-tab-help.php:136
+msgctxt "help page section title"
+msgid "System Information"
+msgstr "Informații despre sistem"
+
+#: templates/settings-tab-help.php:111
+msgctxt "help page section title"
+msgid "Get Help"
+msgstr "Primești ajutor"
+
+#. translators: %s table name.
+#: templates/settings-tab-help.php:90
+msgctxt "help page"
+msgid "Required table \"%s\" does not exist."
+msgstr "Tabelul cerut „%s” nu există."
+
+#: templates/settings-tab-help.php:72
+msgid "Help & Support"
+msgstr "Ajutor și suport"
+
+#: templates/email-summary-report-text.php:276
+#: templates/email-summary-report-text.php:281
+#: templates/email-summary-report.php:579
+#: templates/email-summary-report.php:599
+msgid "Notes"
+msgstr "Note"
+
+#: loggers/class-user-logger.php:146
+msgctxt "User logger: search"
+msgid "Failed login (unknown user)"
+msgstr "Autentificarea a eșuat (utilizator necunoscut)"
+
+#: loggers/class-user-logger.php:143
+msgctxt "User logger: search"
+msgid "Failed login (known user)"
+msgstr "Autentificarea a eșuat (utilizator cunoscut)"
+
+#: loggers/class-translations-logger.php:35
+msgctxt "Translations logger: search"
+msgid "Translation updates"
+msgstr "Actualizări la traduceri"
+
+#: loggers/class-translations-logger.php:33
+msgctxt "Translations logger: search"
+msgid "All translation updates"
+msgstr "Toate actualizările pentru traduceri"
+
+#: loggers/class-translations-logger.php:32
+msgctxt "Translations logger: search"
+msgid "Translations"
+msgstr "Traduceri"
+
+#: loggers/class-simple-history-logger.php:54
+msgctxt "Simple History logger: search"
+msgid "Settings changes"
+msgstr "Modificări la setări"
+
+#: loggers/class-privacy-logger.php:61
+msgctxt "Privacy logger: search"
+msgid "Data export requests"
+msgstr "Cereri pentru exportul datelor"
+
+#: loggers/class-privacy-logger.php:57
+msgctxt "Privacy logger: search"
+msgid "Privacy page changes"
+msgstr "Modificări la pagina Confidențialitate"
+
+#: loggers/class-privacy-logger.php:54
+msgctxt "Privacy logger: search"
+msgid "Privacy"
+msgstr "Confidențialitate"
+
+#: loggers/class-privacy-logger.php:69
+msgctxt "Privacy logger: search"
+msgid "Data erasure requests"
+msgstr "Cereri pentru ștergerea datelor"
+
+#: loggers/class-plugin-limit-login-attempts-logger.php:46
+msgctxt "Limit Login Attempts logger: search"
+msgid "Settings changes"
+msgstr "Modificări la setări"
+
+#: loggers/class-plugin-jetpack-logger.php:34
+msgctxt "Jetpack logger: search"
+msgid "Jetpack"
+msgstr "Jetpack"
+
+#: loggers/class-plugin-beaver-builder-logger.php:54
+msgctxt "Beaver Builder logger: search"
+msgid "Layouts and templates saved"
+msgstr "Aranjamente și șabloane salvate"
+
+#: inc/services/class-failed-logins-settings-page-teaser.php:264
+msgid "Save Changes"
+msgstr "Salvează modificările"
+
+#: inc/services/class-failed-logins-settings-page-teaser.php:50
+#: inc/services/class-failed-logins-settings-page-teaser.php:53
+msgid "Failed login attempts"
+msgstr "Încercări de autentificare eșuate"
+
+#: inc/services/class-alerts-settings-page-teaser.php:748
+msgid "Administrator"
+msgstr "Administrator"
+
+#: inc/services/class-alerts-settings-page-teaser.php:746
+msgid "New Role"
+msgstr "Rol nou"
+
+#: inc/services/class-alerts-settings-page-teaser.php:742
+msgid "User Role Changes"
+msgstr "Modificări la roluri de utilizator"
+
+#: inc/services/class-alerts-settings-page-teaser.php:725
+msgid "Plugin Installs"
+msgstr "Instalări de module"
+
+#: inc/services/class-alerts-settings-page-teaser.php:708
+#: inc/services/class-alerts-settings-page-teaser.php:729
+msgid "Message Type"
+msgstr "Tip de mesaj"
+
+#: inc/services/class-alerts-settings-page-teaser.php:704
+#: inc/services/class-failed-logins-settings-page-teaser.php:96
+msgid "Failed Login Attempts"
+msgstr "Încercări de autentificare eșuate"
+
+#: inc/services/class-alerts-settings-page-teaser.php:472
+msgid "Unlock Alerts & Notifications"
+msgstr "Deblochează alerte și notificări"
+
+#: inc/services/class-alerts-settings-page-teaser.php:456
+msgid "+ Add Custom Rule"
+msgstr "+ Adaugă o regulă personalizată"
+
+#: inc/services/class-alerts-settings-page-teaser.php:450
+msgid "No custom rules configured yet."
+msgstr "Nu ai configurat nicio regulă personalizată până acum."
+
+#: inc/event-details/class-event-details-item-image-diff-table-row-formatter.php:124
+#: inc/services/class-alerts-settings-page-teaser.php:441
+#: loggers/class-categories-logger.php:117 loggers/class-menu-logger.php:857
+#: loggers/class-menu-logger.php:866 loggers/class-options-logger.php:955
+#: loggers/class-post-logger.php:2358
+msgid "None"
+msgstr "Niciuna"
+
+#: inc/services/class-alerts-settings-page-teaser.php:430
+msgid "No conditions"
+msgstr "Nicio condiție"
+
+#: inc/services/class-alerts-settings-page-teaser.php:398
+#: inc/services/class-alerts-settings-page-teaser.php:422
+msgid "When"
+msgstr "Când"
+
+#. translators: %s: destination type name
+#: inc/services/class-alerts-settings-page-teaser.php:273
+msgid "Add %s"
+msgstr "Adaugă %s"
+
+#: inc/services/class-alerts-settings-page-teaser.php:262
+msgid "No destinations configured."
+msgstr "Nu ai configurat nicio destinație."
+
+#. translators: %d: number of alert rules
+#: inc/services/class-alerts-settings-page-teaser.php:245
+msgid "%d rule"
+msgid_plural "%d rules"
+msgstr[0] "o regulă"
+msgstr[1] "%d reguli"
+msgstr[2] "%d de reguli"
+
+#: inc/services/class-alerts-settings-page-teaser.php:238
+#: inc/services/class-alerts-settings-page-teaser.php:420
+msgid "Show more details"
+msgstr "Arată mai multe detalii"
+
+#: inc/services/class-alerts-settings-page-teaser.php:232
+#: inc/services/class-alerts-settings-page-teaser.php:414
+msgid "Edit"
+msgstr "Editează"
+
+#: inc/services/class-alerts-settings-page-teaser.php:119
+#: inc/services/class-alerts-settings-page-teaser.php:180
+msgid "Custom Rules"
+msgstr "Reguli personalizate"
+
+#: inc/services/class-alerts-settings-page-teaser.php:115
+#: inc/services/class-alerts-settings-page-teaser.php:175
+msgid "Presets"
+msgstr "Pre-setări"
+
+#: inc/services/class-alerts-settings-page-teaser.php:111
+#: inc/services/class-alerts-settings-page-teaser.php:170
+#: inc/services/class-alerts-settings-page-teaser.php:399
+#: inc/services/class-alerts-settings-page-teaser.php:433
+msgid "Destinations"
+msgstr "Destinații"
+
+#: inc/services/class-alerts-settings-page-teaser.php:52
+#: inc/services/class-alerts-settings-page-teaser.php:55
+#: inc/services/class-status-box-service.php:238
+msgid "Alerts"
+msgstr "Alerte"
+
+#: inc/services/class-admin-pages.php:231
+msgid "Click to enable experimental features"
+msgstr "Dă clic pentru a activa funcționalitățile experimentale"
+
+#: inc/services/class-admin-pages.php:230
+msgid "Click to disable experimental features"
+msgstr "Dă clic pentru a dezactiva funcționalitățile experimentale"
+
+#: inc/services/class-admin-pages.php:229
+msgid "Experimental: Off"
+msgstr "Experimentale: dezactivate"
+
+#: inc/services/class-admin-pages.php:228
+msgid "Experimental: On"
+msgstr "Experimentale: activate"
+
+#: inc/class-stats-view.php:869
+msgctxt "stats section title"
+msgid "Notes"
+msgstr "Note"
+
+#: dropins/class-settings-help-support-dropin.php:156
+#: templates/settings-tab-help.php:149
+msgctxt "help page"
+msgid "Copy to Clipboard"
+msgstr "Copiază în clipboard"
+
+#: dropins/class-settings-help-support-dropin.php:155
+#: templates/settings-tab-help.php:152
+msgctxt "help page"
+msgid "Refresh"
+msgstr "Reîmprospătează"
+
+#: dropins/class-settings-help-support-dropin.php:154
+msgctxt "help page"
+msgid "Failed to copy."
+msgstr "Copierea a eșuat."
+
+#: dropins/class-settings-help-support-dropin.php:148
+#: templates/settings-tab-help.php:102
+msgctxt "help page"
+msgid "Checking..."
+msgstr "Verific..."
+
+#: inc/services/wp-cli-commands/class-wp-cli-dev-command.php:204
+msgid "Options deleted."
+msgstr "Am șters opțiunile."
+
+#: inc/services/class-channels-settings-page.php:355
+msgid "Table"
+msgstr "Tabel"
+
+#: inc/services/class-alerts-settings-page-teaser.php:216
+#: inc/services/class-alerts-settings-page-teaser.php:225
+#: inc/services/class-alerts-settings-page-teaser.php:397
+#: inc/services/class-alerts-settings-page-teaser.php:405
+#: inc/services/class-channels-settings-page.php:351
+#: loggers/class-categories-logger.php:238
+msgid "Name"
+msgstr "Nume"
+
+#: inc/services/class-channels-settings-page.php:346
+msgid "Database"
+msgstr "Bază de date"
+
+#: inc/services/class-abilities-service.php:903
+#: inc/services/class-channels-settings-page.php:329
+msgid "Username"
+msgstr "Nume utilizator"
+
+#: inc/channels/class-file-channel.php:500
+msgid "Folder is public."
+msgstr "Dosarul este public."
+
+#: inc/channels/class-file-channel.php:453
+msgid "Writable"
+msgstr "Poate fi scris"
+
+#: inc/channels/class-file-channel.php:446
+msgid "Folder exists but is not writable. Check folder permissions."
+msgstr "Dosarul există dar nu poate fi scris. Verifică permisiunile pentru dosar."
+
+#: inc/channels/class-file-channel.php:439
+msgid "Folder could not be created. Check that the parent directory is writable."
+msgstr "Dosarul nu a putut fi creat. Verifică dacă directorul părinte poate fi scris."
+
+#: inc/channels/class-file-channel.php:263
+msgid "Create a new file"
+msgstr "Creează un fișier nou"
+
+#: inc/channels/class-file-channel.php:259
+msgid "monthly"
+msgstr "lunar"
+
+#: inc/channels/class-file-channel.php:258
+msgid "weekly"
+msgstr "săptămânal"
+
+#: inc/channels/class-file-channel.php:257
+msgid "daily"
+msgstr "zilnic"
+
+#: inc/channels/class-file-channel.php:119
+msgid "Local Files"
+msgstr "Fișiere locale"
+
+#: loggers/class-theme-logger.php:61
+msgid "Failed to update theme \"{theme_name}\""
+msgstr "Actualizarea temei „{theme_name}” a eșuat"
+
+#: loggers/class-notes-logger.php:97
+msgctxt "Notes logger - detailed output"
+msgid "Content"
+msgstr "Conținut"
+
+#: loggers/class-notes-logger.php:63
+msgctxt "Notes logger: search"
+msgid "Reopened notes"
+msgstr "Note redeschise"
+
+#: loggers/class-notes-logger.php:60
+msgctxt "Notes logger: search"
+msgid "Resolved notes"
+msgstr "Note rezolvate"
+
+#: loggers/class-notes-logger.php:57
+msgctxt "Notes logger: search"
+msgid "Deleted notes"
+msgstr "Note șterse"
+
+#: loggers/class-notes-logger.php:54
+msgctxt "Notes logger: search"
+msgid "Edited notes"
+msgstr "Note editate"
+
+#: loggers/class-notes-logger.php:48
+msgctxt "Notes logger: search"
+msgid "Added notes"
+msgstr "Note adăugate"
+
+#: loggers/class-notes-logger.php:46
+msgctxt "Notes logger: search"
+msgid "Notes"
+msgstr "Note"
+
+#: loggers/class-core-updates-logger.php:25
+msgid "Failed to update WordPress"
+msgstr "Actualizarea WordPress a eșuat"
+
+#: inc/services/wp-cli-commands/class-wp-cli-dev-command.php:149
+msgid "Plugin deactivated."
+msgstr "Modulul este dezactivat."
+
+#. translators: %d: number of options deleted
+#: inc/services/wp-cli-commands/class-wp-cli-dev-command.php:120
+msgid "%d option deleted."
+msgid_plural "%d options deleted."
+msgstr[0] "Am șters o opțiune."
+msgstr[1] "Am șters %d opțiuni."
+msgstr[2] "Am șters %d de opțiuni."
+
+#: dropins/class-tools-menu-dropin.php:158
+msgid "Available Tools"
+msgstr "Unelte disponibile"
+
+#: dropins/class-tools-menu-dropin.php:145
+msgid "Tools Overview"
+msgstr "Prezentare generală unelte"
+
+#: dropins/class-tools-menu-dropin.php:115
+#: dropins/class-tools-menu-dropin.php:125
+msgctxt "tools overview subtab title"
+msgid "Tools Overview"
+msgstr "Prezentare generală unelte"
+
+#: dropins/class-tools-menu-dropin.php:114
+#: dropins/class-tools-menu-dropin.php:124
+msgctxt "tools overview subtab name"
+msgid "Overview"
+msgstr "Prezentare generală"
+
+#: dropins/class-sidebar-email-promo-dropin.php:192
+msgid "Invalid nonce"
+msgstr "Nunicul nu este valid"
+
+#: dropins/class-rss-dropin.php:594
+msgid "RSS feed"
+msgstr "Flux RSS"
+
+#: dropins/class-rss-dropin.php:177
+msgid "Enable feed"
+msgstr "Activează fluxul"
+
+#: dropins/class-rss-dropin.php:74
+msgctxt "feeds settings headline"
+msgid "RSS and JSON feeds"
+msgstr "Fluxuri RSS și JSON"
+
+#: dropins/class-react-dropin.php:87 dropins/class-react-dropin.php:105
+msgid "Loading history…"
+msgstr "Încarc istoricul..."
+
+#: dropins/class-import-dropin.php:500
+msgid "Total"
+msgstr "Total"
+
+#: dropins/class-import-dropin.php:470
+msgid "Events to create"
+msgstr "Evenimente de creat"
+
+#: dropins/class-import-dropin.php:467 loggers/class-media-logger.php:528
+msgid "Type"
+msgstr "Tip"
+
+#: loggers/class-core-files-logger.php:328
+msgid "Additional files"
+msgstr "Fișiere suplimentare"
+
+#: templates/email-summary-report.php:755
+msgid "View Activity Log"
+msgstr "Vezi jurnalul de activități"
+
+#: templates/email-summary-report.php:338
+msgid "Website"
+msgstr "Site web"
+
+#: templates/email-summary-report-text.php:242
+#: templates/email-summary-report-text.php:247
+#: templates/email-summary-report.php:483
+#: templates/email-summary-report.php:503
+msgid "Posts and Pages"
+msgstr "Articole și pagini"
+
+#: inc/services/class-licences-settings-page.php:200
+msgid "How to install an add-on"
+msgstr "Cum să instalezi un supliment"
+
+#: templates/email-summary-report-text.php:28
+#: templates/email-summary-report.php:40
+msgid "Website Activity Summary"
+msgstr "Rezumat activități pe site"
+
+#: inc/class-wp-rest-events-controller.php:1482
+#: inc/class-wp-rest-events-controller.php:1511
+#: inc/class-wp-rest-events-controller.php:1560
+#: inc/class-wp-rest-events-controller.php:1600 build/index.js:22
+msgid "Event not found."
+msgstr "Nu am găsit evenimentul."
+
+#: inc/services/class-email-report-service.php:497
+#: inc/services/class-email-report-service.php:522
+#: templates/email-summary-report.php:43 templates/email-summary-report.php:203
+msgid "No activity"
+msgstr "Nicio activitate"
+
+#: inc/services/class-alerts-settings-page-teaser.php:497
+#: inc/services/class-email-report-service.php:1216
+msgid "Recipients"
+msgstr "Destinatari"
+
+#: inc/class-wp-rest-stats-controller.php:642
+msgid "Detailed stats."
+msgstr "Statistici detaliate."
+
+#: inc/services/class-privacy-data-handler.php:365 build/index.js:7
+msgid "Date"
+msgstr "Dată"
+
+#: inc/services/class-stats-service.php:50
+msgctxt "dashboard menu name"
+msgid "History Insights"
+msgstr "Informații generale istoric"
+
+#: inc/services/class-stats-service.php:49
+msgctxt "dashboard title name"
+msgid "History Insights - Simple History"
+msgstr "Informații generale istoric - Simple History"
+
+#: inc/services/class-history-insights-sidebar-service.php:444
+msgid "Only administrators can see user names and avatars."
+msgstr "Numai administratorii pot să vadă nume de utilizator și avatarele."
+
+#: inc/services/class-history-insights-sidebar-service.php:354
+#: inc/services/class-history-insights-sidebar-service.php:362
+#: inc/services/class-history-insights-sidebar-service.php:370
+msgid "event"
+msgid_plural "events"
+msgstr[0] "eveniment"
+msgstr[1] "evenimente"
+msgstr[2] "de evenimente"
+
+#: inc/class-stats-view.php:71
+#: inc/services/class-history-insights-sidebar-service.php:352
+#: build/index-admin-bar.js:1 build/index.js:1 build/index.js:14
+msgid "Today"
+msgstr "Azi"
+
+#. translators: 1 is number of days.
+#: inc/services/class-history-insights-sidebar-service.php:213
+msgid "Daily activity over last %d days"
+msgstr "Activitate zilnică în ultimele %d de zile"
+
+#. translators: 1 is number of days.
+#: inc/services/class-history-insights-sidebar-service.php:440
+msgid "Most active users in last %d days"
+msgstr "Utilizatori activi frecvent în ultimele %d zile"
+
+#: inc/services/class-history-insights-sidebar-service.php:678
+msgid "See all History Insights"
+msgstr "Vezi toate informațiile din istoric"
+
+#: inc/class-wp-rest-events-controller.php:1453
+msgid "Sorry, you are not allowed to update events."
+msgstr "Regret, nu ai voie să actualizezi evenimentele."
+
+#: inc/class-wp-rest-events-controller.php:795
+msgid "Whether the event is sticky and appended to the result set."
+msgstr "Dacă evenimentul este fix și adăugat la setul de rezultate."
+
+#: inc/class-wp-rest-events-controller.php:791
+msgid "Whether the event is sticky."
+msgstr "Dacă evenimentul este fix."
+
+#: inc/class-wp-rest-events-controller.php:547
+msgid "Only return sticky events."
+msgstr "Returnează numai evenimente fixe."
+
+#: inc/class-wp-rest-events-controller.php:541
+msgid "Include sticky events in the result set."
+msgstr "Include evenimentele fixe în setul de rezultate."
+
+#: inc/class-stats-view.php:31
+#: inc/services/class-history-insights-sidebar-service.php:88
+msgid "History Insights"
+msgstr "Informații generale istoric"
+
+#: inc/class-export.php:232
+msgctxt "CSV export header"
+msgid "Details"
+msgstr "Detalii"
+
+#: inc/class-export.php:228
+msgctxt "CSV export header"
+msgid "User Email"
+msgstr "Email utilizator"
+
+#: inc/class-export.php:227
+msgctxt "CSV export header"
+msgid "Message Key"
+msgstr "Cheie mesaj"
+
+#: inc/class-export.php:226
+msgctxt "CSV export header"
+msgid "Initiator"
+msgstr "Inițiator"
+
+#: inc/class-export.php:225
+msgctxt "CSV export header"
+msgid "Level"
+msgstr "Nivel"
+
+#: inc/class-export.php:222
+msgctxt "CSV export header"
+msgid "Date (UTC)"
+msgstr "Dată (UTC)"
+
+#: dropins/class-export-dropin.php:155
+msgctxt "Export dropin: include headers"
+msgid "Include headers"
+msgstr "Include anteturile"
+
+#: inc/class-export.php:233
+msgctxt "CSV export header"
+msgid "Occasions"
+msgstr "Ocazii"
+
+#: inc/class-export.php:230
+msgctxt "CSV export header"
+msgid "User Roles"
+msgstr "Roluri de utilizator"
+
+#: inc/class-export.php:229
+msgctxt "CSV export header"
+msgid "User Login"
+msgstr "Autentificare utilizatori"
+
+#: inc/class-export.php:224
+msgctxt "CSV export header"
+msgid "Logger"
+msgstr "Înregistrator"
+
+#: inc/class-export.php:223
+msgctxt "CSV export header"
+msgid "Date (local)"
+msgstr "Dată (locală)"
+
+#: inc/class-events-stats.php:535
+#: inc/services/class-email-report-service.php:520
+#: inc/services/class-stats-service.php:298
+msgid "Saturday"
+msgstr "Sâmbătă"
+
+#: inc/class-events-stats.php:534
+#: inc/services/class-email-report-service.php:519
+#: inc/services/class-stats-service.php:297
+msgid "Friday"
+msgstr "Vineri"
+
+#: inc/class-events-stats.php:533
+#: inc/services/class-email-report-service.php:518
+#: inc/services/class-stats-service.php:296
+msgid "Thursday"
+msgstr "Joi"
+
+#: inc/class-events-stats.php:532
+#: inc/services/class-email-report-service.php:517
+#: inc/services/class-stats-service.php:295
+msgid "Wednesday"
+msgstr "Miercuri"
+
+#: inc/class-events-stats.php:531
+#: inc/services/class-email-report-service.php:516
+#: inc/services/class-stats-service.php:294
+msgid "Tuesday"
+msgstr "Marți"
+
+#: inc/class-events-stats.php:530
+#: inc/services/class-email-report-service.php:515
+#: inc/services/class-stats-service.php:293
+msgid "Monday"
+msgstr "Luni"
+
+#: inc/class-events-stats.php:529
+#: inc/services/class-email-report-service.php:514
+#: inc/services/class-stats-service.php:292
+msgid "Sunday"
+msgstr "Duminică"
+
+#: inc/services/class-stats-service.php:300 build/index.js:10
+msgid "Events"
+msgstr "Evenimente"
+
+#: inc/class-stats-view.php:927
+msgctxt "stats section title"
+msgid "Activity calendar"
+msgstr "Calendar activități"
+
+#: inc/class-stats-view.php:845
+msgctxt "stats section title"
+msgid "Media"
+msgstr "Media"
+
+#: inc/class-stats-view.php:835 templates/email-summary-report-text.php:244
+#: templates/email-summary-report-text.php:255
+#: templates/email-summary-report.php:492
+#: templates/email-summary-report.php:521
+msgid "Edits"
+msgstr "Editări"
+
+#: inc/class-stats-view.php:831 templates/email-summary-report-text.php:254
+#: templates/email-summary-report.php:518
+msgid "Uploads"
+msgstr "Încărcări"
+
+#: inc/class-stats-view.php:808 inc/services/class-post-history-column.php:432
+msgid "Trashed"
+msgstr "Aruncate la gunoi"
+
+#: inc/class-stats-view.php:781
+msgid "Removed users"
+msgstr "Utilizatori înlăturați"
+
+#: inc/class-stats-view.php:777
+msgid "Added users"
+msgstr "Utilizatori adăugați"
+
+#: inc/class-stats-view.php:769 inc/services/class-email-report-service.php:856
+#: templates/email-summary-report-text.php:289
+#: templates/email-summary-report.php:617
+msgid "Failed logins"
+msgstr "Autentificări eșuate"
+
+#: inc/class-stats-view.php:765 inc/services/class-email-report-service.php:855
+#: templates/email-summary-report-text.php:288
+#: templates/email-summary-report.php:614
+msgid "Successful logins"
+msgstr "Autentificări făcute cu succes"
+
+#: inc/class-stats-view.php:746 inc/class-stats-view.php:839
+msgid "Deletions"
+msgstr "Ștergeri"
+
+#: inc/class-stats-view.php:773 inc/services/class-email-report-service.php:858
+#: templates/email-summary-report-text.php:291
+#: templates/email-summary-report.php:625
+msgid "Profile updates"
+msgstr "Actualizări la profiluri"
+
+#: inc/class-stats-view.php:742 templates/email-summary-report-text.php:302
+#: templates/email-summary-report.php:655
+msgid "Deactivations"
+msgstr "Dezactivări"
+
+#: inc/class-stats-view.php:738
+msgid "Updates done"
+msgstr "Actualizări făcute"
+
+#: inc/class-stats-view.php:734
+msgid "Updates found"
+msgstr "Actualizări găsite"
+
+#: inc/class-stats-view.php:730 templates/email-summary-report-text.php:301
+#: templates/email-summary-report.php:652
+msgid "Activations"
+msgstr "Activări"
+
+#: inc/class-stats-view.php:550 inc/class-stats-view.php:696
+msgid "View more details"
+msgstr "Vezi mai multe detalii"
+
+#: inc/class-stats-view.php:496
+msgctxt "stats table header"
+msgid "Events"
+msgstr "Evenimente"
+
+#: inc/class-stats-view.php:495
+msgctxt "stats table header"
+msgid "User"
+msgstr "Utilizator"
+
+#: inc/class-stats-view.php:364
+msgctxt "stats table header"
+msgid "Number of events"
+msgstr "Număr de evenimente"
+
+#: inc/class-stats-view.php:363
+msgctxt "stats table header"
+msgid "Post"
+msgstr "Articol"
+
+#: inc/class-stats-view.php:336
+msgctxt "stats section title"
+msgid "Most edited posts and pages"
+msgstr "Articolele și paginile cel mai mult editate"
+
+#: inc/class-stats-view.php:315
+msgid "No users are currently logged in."
+msgstr "În prezent, nu este autentificat niciun utilizator."
+
+#. translators: %s: IP address
+#: inc/class-stats-view.php:294
+msgid "IP: %s"
+msgstr "IP: %s"
+
+#. translators: %s: session expiration date and time
+#: inc/class-stats-view.php:281
+msgid "Expires: %s"
+msgstr "Expiră: %s"
+
+#. translators: %s: login date and time
+#: inc/class-stats-view.php:270
+msgid "Login: %s"
+msgstr "Autentificare: %s"
+
+#. translators: %d: number of active sessions
+#: inc/class-stats-view.php:251
+msgid "%d active session"
+msgid_plural "%d active sessions"
+msgstr[0] "o sesiune activă"
+msgstr[1] "%d sesiuni active"
+msgstr[2] "%d de sesiuni active"
+
+#: inc/class-stats-view.php:226
+msgctxt "stats section title"
+msgid "Currently Logged In Users"
+msgstr "Utilizatori autentificați acum"
+
+#: inc/class-stats-view.php:191
+msgid "Activity by date"
+msgstr "Activități după dată"
+
+#: inc/class-stats-view.php:140
+msgid "Total users"
+msgstr "Total utilizatori"
+
+#: inc/class-stats-view.php:135 templates/email-summary-report-text.php:201
+#: templates/email-summary-report.php:365
+msgid "Total events"
+msgstr "Total evenimente"
+
+#. translators: %s: site name
+#: inc/class-stats-view.php:126
+msgid "Summary for %s"
+msgstr "Rezumat pentru %s"
+
+#. translators: 1: Start date, 2: End date
+#: inc/class-stats-view.php:61
+msgid "%1$s - %2$s"
+msgstr "%1$s - %2$s"
+
+#: inc/class-stats-view.php:800 inc/services/class-post-history-column.php:430
+#: templates/email-summary-report-text.php:243
+#: templates/email-summary-report-text.php:290
+#: templates/email-summary-report.php:489
+#: templates/email-summary-report.php:622
+msgid "Created"
+msgstr "Creat"
+
+#: inc/class-stats-view.php:145
+msgid "Users with most events"
+msgstr "Utilizatori cu cele mai multe evenimente"
+
+#. translators: 1: service class name.
+#: inc/class-simple-history.php:261
+msgid "A service was not found. Classname was \"%1$s\"."
+msgstr "Serviciul nu a fost găsit. Numele clasei a fost „%1$s”."
+
+#: inc/class-stats-view.php:804
+msgid "Updated"
+msgstr "Actualizat"
+
+#: inc/class-stats-view.php:902
+msgctxt "stats section title"
+msgid "Peak activity days"
+msgstr "Zile de vârf pentru activități"
+
+#: inc/class-stats-view.php:897
+msgctxt "stats section title"
+msgid "Peak activity times"
+msgstr "Ore de vârf pentru activități"
+
+#: inc/class-stats-view.php:818
+msgctxt "stats section title"
+msgid "Posts & pages activity"
+msgstr "Activități pentru articole și pagini"
+
+#: inc/class-stats-view.php:787
+msgctxt "stats section title"
+msgid "User profile activity"
+msgstr "Activități pentru profiluri de utilizator"
+
+#: inc/class-stats-view.php:726
+msgid "Installations"
+msgstr "Instalări"
+
+#: inc/class-stats-view.php:639
+msgid "Outside selected date range"
+msgstr "În afara intervalului de timp selectat"
+
+#. translators: %d: number of events
+#: inc/class-stats-view.php:440 inc/class-stats-view.php:638
+msgid "%d event"
+msgid_plural "%d events"
+msgstr[0] "Un eveniment"
+msgstr[1] "%d evenimente"
+msgstr[2] "%d de evenimente"
+
+#: inc/class-stats-view.php:605
+msgid "Sat"
+msgstr "S"
+
+#: inc/class-stats-view.php:604
+msgid "Fri"
+msgstr "V"
+
+#: inc/class-stats-view.php:603
+msgid "Thu"
+msgstr "J"
+
+#: inc/class-stats-view.php:602
+msgid "Wed"
+msgstr "Mi"
+
+#: inc/class-stats-view.php:601
+msgid "Tue"
+msgstr "Ma"
+
+#: inc/class-stats-view.php:600
+msgid "Mon"
+msgstr "L"
+
+#: inc/class-stats-view.php:599
+msgid "Sun"
+msgstr "D"
+
+#: inc/class-stats-view.php:157
+msgid "User profile actions"
+msgstr "Acțiuni pentru profiluri de utilizator"
+
+#: inc/class-stats-view.php:165
+msgid "Plugin actions"
+msgstr "Acțiuni pentru module"
+
+#. translators: 1: service class name.
+#: inc/class-simple-history.php:277
+msgid "A service must extend the Service base class. Classname was \"%1$s\"."
+msgstr "Un serviciu trebuie să extindă clasa de bază Servicii. Numele clasei a fost „%1$s”."
+
+#: templates/settings-tab-help.php:180
+msgctxt "help page section title"
+msgid "Frequently Asked Questions"
+msgstr "Întrebări frecvente"
+
+#: templates/settings-tab-help.php:164
+msgctxt "help page section title"
+msgid "Documentation"
+msgstr "Documentație"
+
+#: inc/services/class-review-reminder-service.php:110
+msgid "I already did!"
+msgstr "Deja am făcut!"
+
+#: inc/services/class-review-reminder-service.php:109
+msgid "Maybe Later"
+msgstr "Poate mai târziu"
+
+#: inc/services/class-admin-page-premium-promo.php:46
+msgctxt "settings menu name"
+msgid "Upgrade to Premium for more features"
+msgstr "Pentru mai multe funcționalități, actualizează la versiunea Premium"
+
+#: inc/services/class-admin-page-premium-promo.php:40
+msgctxt "settings menu name"
+msgid "Get Premium"
+msgstr "Ia versiunea Premium"
+
+#: dropins/class-settings-help-support-dropin.php:94
+msgctxt "dashboard title name"
+msgid "Help & Support"
+msgstr "Ajutor și suport"
+
+#: dropins/class-settings-help-support-dropin.php:82
+#: dropins/class-settings-help-support-dropin.php:103
+msgctxt "dashboard title name"
+msgid "Support"
+msgstr "Suport"
+
+#: dropins/class-settings-help-support-dropin.php:81
+#: dropins/class-settings-help-support-dropin.php:102
+msgctxt "settings menu name"
+msgid "Support"
+msgstr "Suport"
+
+#: dropins/class-settings-help-support-dropin.php:42
+#: dropins/class-settings-help-support-dropin.php:93
+msgctxt "settings menu name"
+msgid "Help & Support"
+msgstr "Ajutor și suport"
+
+#. translators: 1: Link to premium support.
+#: templates/settings-tab-help.php:126
+msgid "If you're using Simple History Premium or any add-ons, you can access <a href=\"%1$s\" target=\"_blank\">premium support</a>."
+msgstr "Dacă folosești Simple History Premium sau orice supliment, ai acces la <a href=\"%1$s\" target=\"_blank\">suport premium</a>."
+
+#. translators: 1: Link to support forum.
+#: templates/settings-tab-help.php:117
+msgid "For support with the free version, please visit the <a href=\"%1$s\" target=\"_blank\">WordPress.org support forum</a>."
+msgstr "Pentru suport la versiunea gratuită, te rog să vizitezi <a href=\"%1$s\" target=\"_blank\">forumul pentru suport WordPress.org</a>."
+
+#: inc/services/class-review-reminder-service.php:108
+msgid "Sure, you're worth it"
+msgstr "Sigur, meriți"
+
+#: inc/services/class-admin-page-premium-promo.php:77
+msgid "Simple History add-ons give you more features to your WordPress site."
+msgstr "Suplimentele Simple History adaugă mai multe funcționalități pe site-ul tău WordPress."
+
+#: inc/services/class-admin-page-premium-promo.php:65
+msgid "Get more features with Simple History Premium"
+msgstr "Ai mai multe funcționalități cu Simple History Premium"
+
+#: inc/services/class-admin-page-premium-promo.php:31
+msgctxt "promo upsell page title"
+msgid "Get more features with Simple History add-ons"
+msgstr "Ai mai multe funcționalități cu suplimentele Simple History"
+
+#: dropins/class-settings-help-support-dropin.php:40
+msgctxt "dashboard title name"
+msgid "Simple History Help & Support"
+msgstr "Ajutor și suport Simple History"
+
+#: dropins/class-sidebar-email-promo-dropin.php:178 build/index.js:1
+msgid "Maybe later"
+msgstr "Poate mai târziu"
+
+#: loggers/class-custom-entry-logger.php:36
+msgctxt "Custom entry logger: search"
+msgid "Custom entries"
+msgstr "Intrări personalizate"
+
+#: dropins/class-sidebar-add-ons-dropin.php:286
+msgid "Add custom events manually"
+msgstr "Adaugă manual evenimente personalizate"
+
+#: loggers/class-custom-entry-logger.php:38
+msgctxt "Custom entry logger: search"
+msgid "Custom entry added"
+msgstr "Intrare personalizată adăugată"
+
+#: loggers/class-user-logger.php:174
+msgctxt "User logger: search"
+msgid "Admin page access denied"
+msgstr "Accesul la pagina de administrare a fost refuzat"
+
+#: loggers/class-custom-entry-logger.php:32
+msgctxt "Logger: Custom Entry"
+msgid "Added a custom entry: {message}"
+msgstr "Am adăugat o intrare personalizată: {message}"
+
+#: loggers/class-custom-entry-logger.php:29
+msgctxt "Logger: Custom Entry"
+msgid "Logs custom entries added through WP-CLI or REST API"
+msgstr "Înregistrează intrările personalizate adăugate prin WP-CLI sau REST API"
+
+#: loggers/class-custom-entry-logger.php:28
+msgctxt "Logger: Custom Entry"
+msgid "Custom Entry Logger"
+msgstr "Înregistrator de intrări personalizate"
+
+#: inc/class-wp-rest-events-controller.php:1408
+msgid "Custom entry logger could not be initialized."
+msgstr "Înregistratorul de intrări personalizate nu a putut fi inițializat."
+
+#: inc/class-wp-rest-events-controller.php:1386
+msgid "Invalid log level specified."
+msgstr "Ai specificat un nivel de jurnal care nu este valid."
+
+#: dropins/class-sidebar-add-ons-dropin.php:289
+msgid "Document important changes by creating custom log entries for team actions, content updates, or system changes that aren't automatically tracked."
+msgstr "Înregistrează schimbările importante prin crearea de intrări personalizate în jurnal pentru acțiuni în cadrul echipei, actualizări la conținut sau modificări la sistem care nu sunt urmărite automat."
+
+#: dropins/class-donate-dropin.php:85
+msgid "✨ Upgrade to Premium"
+msgstr "✨ Actualizează la Premium"
+
+#: inc/services/class-setup-settings-page.php:272
+msgid "History menu position"
+msgstr "Poziție meniu Istoric"
+
+#: inc/services/class-setup-settings-page.php:190
+msgid "General settings"
+msgstr "Setări generale"
+
+#: dropins/class-sidebar-add-ons-dropin.php:277
+#: dropins/class-sidebar-email-promo-dropin.php:140
+msgid "New!"
+msgstr "Nou!"
+
+#: inc/services/class-setup-settings-page.php:328
+msgid "Top of main menu"
+msgstr "Partea de sus a meniului principal"
+
+#: inc/services/class-setup-settings-page.php:154
+msgctxt "settings menu name"
+msgid "Simple History"
+msgstr "Simple History"
+
+#: inc/services/class-setup-settings-page.php:332
+msgid "Bottom of main menu"
+msgstr "Partea de jos a meniului principal"
+
+#: inc/services/class-setup-settings-page.php:340
+msgid "Inside tools menu item"
+msgstr "Element de meniu în Unelte"
+
+#: inc/services/class-setup-settings-page.php:336
+msgid "Inside dashboard menu item"
+msgstr "Element de meniu în Panou control"
+
+#: dropins/class-sidebar-add-ons-dropin.php:297
+msgid "Allow only specified users to see Simple History in the WordPress admin."
+msgstr "Permite numai unor anumiți utilizatorilor să vadă Simple History în administrarea WordPress."
+
+#: dropins/class-sidebar-add-ons-dropin.php:294
+msgid "Stealth Mode"
+msgstr "Mod invizibil"
+
+#: dropins/class-sidebar-dropin.php:62
+msgctxt "Sidebar box"
+msgid "Need help?"
+msgstr "Ai nevoie de ajutor?"
+
+#: inc/class-wp-rest-support-info-controller.php:141
+#: inc/class-wp-rest-support-info-controller.php:142
+#: inc/class-wp-rest-support-info-controller.php:606
+#: inc/services/class-alerts-settings-page-teaser.php:409
+#: inc/services/class-message-control-settings-page-teaser.php:164
+#: inc/services/wp-cli-commands/class-wp-cli-stealth-mode-command.php:35
+#: inc/services/wp-cli-commands/class-wp-cli-stealth-mode-command.php:39
+#: loggers/class-menu-logger.php:729
+msgid "Disabled"
+msgstr "Dezactivat"
+
+#: inc/channels/class-channel.php:152
+#: inc/class-wp-rest-support-info-controller.php:141
+#: inc/class-wp-rest-support-info-controller.php:142
+#: inc/class-wp-rest-support-info-controller.php:606
+#: inc/services/class-message-control-settings-page-teaser.php:161
+#: inc/services/wp-cli-commands/class-wp-cli-stealth-mode-command.php:35
+#: inc/services/wp-cli-commands/class-wp-cli-stealth-mode-command.php:39
+#: loggers/class-menu-logger.php:728
+msgid "Enabled"
+msgstr "Activat"
+
+#: inc/services/wp-cli-commands/class-wp-cli-stealth-mode-command.php:38
+msgid "Partial Stealth Mode"
+msgstr "Mod invizibil parțial"
+
+#: inc/services/wp-cli-commands/class-wp-cli-stealth-mode-command.php:34
+msgid "Full Stealth Mode"
+msgstr "Mod invizibil întreg"
+
+#: inc/services/class-setup-settings-page.php:148
+msgctxt "settings menu name"
+msgid "Settings"
+msgstr "Setări"
+
+#: inc/services/class-admin-pages.php:51
+msgctxt "dashboard menu name"
+msgid "Event Log"
+msgstr "Jurnal de evenimente"
+
+#: inc/services/class-admin-pages.php:36
+msgctxt "dashboard title name"
+msgid "History"
+msgstr "Istoric"
+
+#: inc/services/class-setup-settings-page.php:137
+msgctxt "settings title name"
+msgid "Simple History Settings"
+msgstr "Setări Simple History"
+
+#. translators: 1 is a link to the settings page retention setting
+#: loggers/class-simple-history-logger.php:643
+msgid "<a href=\"%1$s\">Set number of days the log is kept.</a>"
+msgstr "<a href=\"%1$s\">Setează numărul de zile pentru păstrarea jurnalului.</a>"
+
+#: inc/services/class-admin-pages.php:50
+msgctxt "dashboard title name"
+msgid "Event Log - Simple History"
+msgstr "Jurnal de evenimente - Simple History"
+
+#: dropins/class-sidebar-add-ons-dropin.php:344
+msgid "Order edits"
+msgstr "Editări comenzi"
+
+#: dropins/class-sidebar-add-ons-dropin.php:338
+msgid "WooCommerce Logger"
+msgstr "Înregistrator WooCommerce"
+
+#: dropins/class-sidebar-add-ons-dropin.php:244
+msgid "Only $29 for 5 sites!"
+msgstr "Numai 29 $ pentru 5 site-uri!"
+
+#: dropins/class-sidebar-add-ons-dropin.php:353
+msgid "Buy WooCommerce Logger"
+msgstr "Cumpără înregistratorul WooCommerce"
+
+#: dropins/class-sidebar-add-ons-dropin.php:348
+msgid "Email templates updates"
+msgstr "Actualizări la șabloane de emailuri"
+
+#: dropins/class-sidebar-add-ons-dropin.php:347
+msgid "WooCommerce settings adjustments"
+msgstr "Ajustări la setările WooCommerce"
+
+#: dropins/class-sidebar-add-ons-dropin.php:346
+msgid "Coupon changes"
+msgstr "Modificări la cupoane"
+
+#: dropins/class-sidebar-add-ons-dropin.php:345
+msgid "Product modifications"
+msgstr "Modificări la produse"
+
+#: dropins/class-sidebar-add-ons-dropin.php:341
+msgid "Log detailed information about many things that happen in your WooCommerce shop:"
+msgstr "Înregistrează informații detaliate despre multe lucruri care se întâmplă în magazinul tău WooCommerce:"
+
+#: dropins/class-sidebar-add-ons-dropin.php:239
+msgid "Buy Debug & Monitor"
+msgstr "Cumpără Depanare și monitor"
+
+#. translators: %d is the event ID
+#: inc/services/wp-cli-commands/class-wp-cli-get-command.php:68
+msgid "No event found with ID %1$d."
+msgstr "Nu am găsit niciun eveniment cu ID-ul %1$d."
+
+#: dropins/class-export-dropin.php:169
+msgctxt "Export dropin: export format"
+msgid "HTML"
+msgstr "HTML"
+
+#: loggers/class-user-logger.php:1453
+msgctxt "User logger"
+msgid "Checked"
+msgstr "Bifat"
+
+#: dropins/class-sidebar-add-ons-dropin.php:231
+msgid "REST API activity"
+msgstr "Activitate REST API"
+
+#: dropins/class-sidebar-add-ons-dropin.php:230
+msgid "HTTP API requests"
+msgstr "Cereri HTTP API"
+
+#: dropins/class-sidebar-add-ons-dropin.php:229
+msgid "Email sending"
+msgstr "Trimitere emailuri"
+
+#: loggers/class-user-logger.php:1439
+msgctxt "User logger"
+msgid "Send notification"
+msgstr "Trimite notificarea"
+
+#. translators: %d: number of rows deleted
+#: inc/services/wp-cli-commands/class-wp-cli-db-command.php:44
+msgid "Removed %1$d rows."
+msgstr "Am înlăturat %1$d rânduri."
+
+#: inc/services/wp-cli-commands/class-wp-cli-db-command.php:35
+msgid "Are you sure you want to clear all logged items?"
+msgstr "Sigur vrei să ștergi toate elementele înregistrate?"
+
+#: dropins/class-sidebar-add-ons-dropin.php:232
+msgid "WP cron jobs"
+msgstr "Sarcini planificate WordPress"
+
+#: dropins/class-sidebar-add-ons-dropin.php:226
+msgid "Keep track of WordPress activities with the Debug & Monitor add-on:"
+msgstr "Urmărește activitățile WordPress cu suplimentul Depanare și monitor:"
+
+#: dropins/class-sidebar-add-ons-dropin.php:220
+#: dropins/class-sidebar-add-ons-dropin.php:335
+msgid "Add-on"
+msgstr "Supliment"
+
+#: dropins/class-sidebar-add-ons-dropin.php:223
+msgid "Debug & Monitor"
+msgstr "Depanare și monitor"
+
+#: dropins/class-sidebar-add-ons-dropin.php:312
+#: inc/services/class-alerts-settings-page-teaser.php:153
+#: inc/services/class-failed-logins-settings-page-teaser.php:120
+#: inc/services/class-failed-logins-settings-page-teaser.php:167
+#: inc/services/class-message-control-settings-page-teaser.php:112
+msgid "Upgrade to Premium"
+msgstr "Actualizează la Premium"
+
+#: dropins/class-sidebar-add-ons-dropin.php:307
+msgid "Remove banners like this one"
+msgstr "Înlătură bannerele ca acesta"
+
+#: dropins/class-sidebar-add-ons-dropin.php:305
+msgid "View a map of where failed login attempts happened"
+msgstr "Vezi o hartă cu locurile în care încercările de autentificare au eșuat"
+
+#: dropins/class-sidebar-add-ons-dropin.php:304
+msgid "Control how to store IP Addresses – anonymized or not"
+msgstr "Controlează cum sunt stocate adresele IP - anonimizate sau nu"
+
+#: dropins/class-sidebar-add-ons-dropin.php:303
+msgid "Limit number of failed login attempts that are logged"
+msgstr "Limitează numărul de încercări de autentificare eșuate care sunt înregistrate"
+
+#: dropins/class-sidebar-add-ons-dropin.php:302
+msgid "Customize log retention by setting the number of days to keep logs"
+msgstr "Personalizează păstrarea jurnalelor setând numărul de zile pentru păstrare"
+
+#: dropins/class-sidebar-add-ons-dropin.php:301
+msgid "Export search results as CSV and JSON"
+msgstr "Exportă rezultatele de căutare ca fișiere CSV și JSON"
+
+#: dropins/class-sidebar-add-ons-dropin.php:269
+msgid "Unlock more features with Simple History Premium!"
+msgstr "Deblochezi mai multe funcționalități cu Simple History Premium!"
+
+#: inc/services/class-setup-settings-page.php:383
+msgid "in the admin bar"
+msgstr "în bara de administrare"
+
+#: loggers/class-options-logger.php:1247 loggers/class-theme-logger.php:674
+#: build/index.js:22
+msgid "Value"
+msgstr "Valoare"
+
+#: inc/class-stats-view.php:73 build/index-admin-bar.js:1 build/index.js:1
+msgid "Last 30 days"
+msgstr "Ultimele 30 de zile"
+
+#: inc/class-stats-view.php:72 build/index-admin-bar.js:1 build/index.js:1
+msgid "Last 7 days"
+msgstr "Ultimele 7 zile"
+
+#: dropins/class-sidebar-add-ons-dropin.php:130
+#: dropins/class-sidebar-add-ons-dropin.php:266 inc/class-helpers.php:2417
+#: inc/services/class-alerts-settings-page-teaser.php:150
+#: inc/services/class-alerts-settings-page-teaser.php:184
+#: inc/services/class-alerts-settings-page-teaser.php:473
+#: inc/services/class-channels-settings-page.php:114
+#: inc/services/class-failed-logins-settings-page-teaser.php:117
+#: inc/services/class-failed-logins-settings-page-teaser.php:281
+#: inc/services/class-message-control-settings-page-teaser.php:109
+#: inc/services/class-message-control-settings-page-teaser.php:185
+#: inc/services/class-status-box-service.php:242 build/index.js:9
+msgid "Premium"
+msgstr "Premium"
+
+#: inc/class-wp-rest-searchoptions-controller.php:133
+#: inc/class-wp-rest-searchoptions-controller.php:142
+msgid "Sorry, you are not allowed to search users."
+msgstr "Regret, nu ai voie să cauți utilizatori."
+
+#: inc/class-wp-rest-events-controller.php:787
+msgid "The permalink of the event."
+msgstr "Legătură permanentă pentru eveniment."
+
+#: inc/class-wp-rest-events-controller.php:768
+msgid "The context of the event."
+msgstr "Context pentru eveniment."
+
+#: inc/class-wp-rest-events-controller.php:401
+msgid "Limit result set to specific IDs."
+msgstr "Limitează setul de rezultate la anumite ID-uri."
+
+#: inc/class-wp-rest-events-controller.php:394
+msgid "Current page of the collection."
+msgstr "Pagina actuală a colecției."
+
+#: inc/class-wp-rest-events-controller.php:386
+#: inc/class-wp-rest-stats-controller.php:226
+msgid "Maximum number of items to be returned in result set."
+msgstr "Număr maxim de elemente care să fie returnat în setul de rezultate."
+
+#: inc/class-wp-rest-events-controller.php:283
+msgid "Sorry, you are not allowed to view this event."
+msgstr "Regret, nu ai voie să vezi acest eveniment."
+
+#: inc/class-wp-rest-events-controller.php:273
+#: inc/class-wp-rest-events-controller.php:1462
+msgid "Invalid event ID."
+msgstr "ID-ul evenimentului nu este valid."
+
+#: inc/class-wp-rest-events-controller.php:250
+#: inc/class-wp-rest-events-controller.php:264
+#: inc/class-wp-rest-events-controller.php:847
+#: inc/class-wp-rest-events-controller.php:863
+#: inc/class-wp-rest-searchoptions-controller.php:100
+#: inc/class-wp-rest-searchoptions-controller.php:114
+msgid "Sorry, you are not allowed to view events."
+msgstr "Regret, nu ai voie să vezi evenimentele."
+
+#: inc/class-wp-rest-events-controller.php:114
+#: inc/class-wp-rest-events-controller.php:133
+#: inc/class-wp-rest-events-controller.php:165
+#: inc/class-wp-rest-events-controller.php:191
+#: inc/class-wp-rest-events-controller.php:211
+#: inc/class-wp-rest-events-controller.php:684
+msgid "Unique identifier for the event."
+msgstr "Identificator unic pentru eveniment."
+
+#: dropins/class-experimental-features-dropin.php:45
+#: inc/services/class-experimental-features-page.php:62
+msgid "Experimental features"
+msgstr "Funcționalități experimentale"
+
+#: dropins/class-experimental-features-dropin.php:61
+msgid "Enable experimental features"
+msgstr "Activează funcționalitățile experimentale"
+
+#: inc/class-wp-rest-events-controller.php:693
+msgid "The date the event was added, in the site's timezone."
+msgstr "Data la care a fost adăugat evenimentul, în fusul orar al site-ului."
+
+#: inc/class-wp-rest-events-controller.php:752
+msgid "Details of the initiator."
+msgstr "Detalii despre inițiator."
+
+#: inc/class-wp-rest-events-controller.php:748
+msgid "The initiator of the event."
+msgstr "Inițiatorul evenimentului."
+
+#: inc/class-wp-rest-events-controller.php:720
+msgid "The details of the event."
+msgstr "Detaliile evenimentului."
+
+#: inc/class-wp-rest-events-controller.php:716
+msgid "The details of the event, with possible markup applied."
+msgstr "Detaliile evenimentului, cu posibil markup aplicat."
+
+#: inc/class-wp-rest-searchoptions-controller.php:79
+msgid "Please provide a search query."
+msgstr "Te rog să oferi o interogare de căutare."
+
+#: inc/class-wp-rest-events-controller.php:764
+msgid "The subsequent occasions count of the event."
+msgstr "Numărul de ocazii ulterioare pentru eveniment."
+
+#: inc/class-wp-rest-events-controller.php:760
+msgid "The occasions ID of the event."
+msgstr "ID-ul ocaziilor pentru eveniment."
+
+#: inc/class-wp-rest-events-controller.php:756
+msgid "The IP addresses of the event."
+msgstr "Adresele IP pentru eveniment."
+
+#: inc/class-wp-rest-events-controller.php:744
+msgid "The log level of the event."
+msgstr "Nivel de înregistrare pentru eveniment."
+
+#: inc/class-wp-rest-events-controller.php:740
+msgid "The message key of the event."
+msgstr "Cheie mesaj pentru eveniment."
+
+#: inc/class-wp-rest-events-controller.php:732
+msgid "The logger of the event."
+msgstr "Înregistratorul evenimentului."
+
+#: inc/class-wp-rest-events-controller.php:724
+msgid "The uninterpolated message of the event."
+msgstr "Mesajul neinterpolat pentru eveniment."
+
+#: inc/class-wp-rest-events-controller.php:712
+msgid "The interpolated message of the event, with possible markup applied."
+msgstr "Mesajul neinterpolat pentru eveniment, cu posibil markup aplicat."
+
+#: inc/class-wp-rest-events-controller.php:708
+msgid "The interpolated message of the event."
+msgstr "Mesajul neinterpolat pentru eveniment."
+
+#: inc/class-wp-rest-events-controller.php:703
+msgid "URL to the event."
+msgstr "URL la eveniment."
+
+#: inc/class-wp-rest-events-controller.php:698
+msgid "The date the event was added, as GMT."
+msgstr "Data la care a fost adăugat evenimentul (GMT)."
+
+#: inc/class-wp-rest-events-controller.php:536
+msgid "Offset the result set by a specific number of items."
+msgstr "Decalează setul de rezultate cu un anumit număr de elemente."
+
+#: inc/class-wp-rest-events-controller.php:531
+msgid "Limit result set to rows with user id."
+msgstr "Limitează setul de rezultate la rânduri cu ID de utilizator."
+
+#: inc/class-wp-rest-events-controller.php:523
+msgid "Limit result set to rows with user ids."
+msgstr "Limitează setul de rezultate la rânduri cu ID-uri de utilizator."
+
+#: inc/class-wp-rest-events-controller.php:514
+msgid "Limit result set to rows with messages. Format: LoggerSlug:message."
+msgstr "Limitează setul de rezultate la rânduri cu mesaje. Format: LoggerSlug:message."
+
+#: inc/class-wp-rest-events-controller.php:506
+msgid "Limit result set to rows with loggers."
+msgstr "Limitează setul de rezultate la rânduri cu înregistratori."
+
+#: inc/class-wp-rest-events-controller.php:497
+msgid "Limit result set to rows with log levels."
+msgstr "Limitează setul de rezultate la rânduri cu niveluri de înregistrare."
+
+#: inc/class-wp-rest-events-controller.php:488
+msgid "Limit result set to rows with date within this range. Format: Y-m."
+msgstr "Limitează setul de rezultate la rânduri cu date din acest interval. Format: m Y."
+
+#: inc/class-wp-rest-events-controller.php:466
+#: inc/class-wp-rest-events-controller.php:481
+msgid "Limit result set to rows with date within this range."
+msgstr "Limitează setul de rezultate la rânduri cu date din acest interval."
+
+#: inc/class-wp-rest-events-controller.php:439
+msgid "Limit result set to rows with date less than or equal to this unix timestamp."
+msgstr "Limitează setul de rezultate la rânduri cu o dată mai mică sau egală cu această datare unix."
+
+#: inc/class-wp-rest-events-controller.php:432
+msgid "Limit result set to rows with date greater than or equal to this unix timestamp."
+msgstr "Limitează setul de rezultate la rânduri cu o dată mai mare sau egală cu această datare unix."
+
+#: inc/class-wp-rest-events-controller.php:412
+msgid "Limit result set to rows with id equal or lower than this."
+msgstr "Limitează setul de rezultate la rânduri cu un ID egal sau mai mic decât acesta."
+
+#: inc/class-wp-rest-events-controller.php:419
+msgid "Limit result set to rows with id greater than this, i.e. more recent than since_id."
+msgstr "Limitează setul de rezultate la rânduri cu un ID mai mare decât acesta, adică mai recent decât since_id."
+
+#: inc/class-wp-rest-events-controller.php:381
+msgid "The max number of occasions to return."
+msgstr "Număr maxim de ocazii de returnat."
+
+#: inc/class-wp-rest-events-controller.php:376
+msgid "The number of occasions to get."
+msgstr "Număr de ocazii de obținut."
+
+#: inc/class-wp-rest-events-controller.php:371
+msgid "Limit result set to rows with occasionsID equal to this."
+msgstr "Limitează setul de rezultate la rânduri cu ID-ul ocazii egal cu acesta."
+
+#: inc/class-wp-rest-events-controller.php:366
+msgid "Limit result set to rows with id lower than this."
+msgstr "Limitează setul de rezultate la rânduri cu un ID mai mic decât acesta."
+
+#: inc/class-wp-rest-events-controller.php:359
+#: inc/class-wp-rest-events-controller.php:688
+msgid "Type of result to return."
+msgstr "Tip de rezultat de returnat."
+
+#: dropins/class-experimental-features-dropin.php:66
+msgid "Try out upcoming features that are still in testing."
+msgstr "Testează funcționalități viitoare care sunt încă în testare."
+
+#: loggers/class-options-logger.php:251
+msgid "Custom Structure"
+msgstr "Structură personalizată"
+
+#: loggers/class-options-logger.php:248
+msgid "Permalinks"
+msgstr "Legături permanente"
+
+#: loggers/class-options-logger.php:242
+msgid "Organize my uploads into month- and year-based folders"
+msgstr "Organizează încărcările mele în dosare lunare și anuale"
+
+#: loggers/class-options-logger.php:236
+msgid "Crop thumbnail to exact dimensions"
+msgstr "Decupează miniatura la dimensiuni exacte"
+
+#: loggers/class-options-logger.php:231
+#: templates/email-summary-report-text.php:253
+#: templates/email-summary-report-text.php:258
+#: templates/email-summary-report.php:512
+#: templates/email-summary-report.php:532
+msgid "Media"
+msgstr "Media"
+
+#: loggers/class-options-logger.php:227
+msgid "Default Avatar"
+msgstr "Avatar implicit"
+
+#: loggers/class-options-logger.php:226
+msgid "Maximum Rating"
+msgstr "Evaluare maximă"
+
+#: loggers/class-options-logger.php:211
+msgid "Comment must be manually approved"
+msgstr "Comentariul trebuie aprobat manual"
+
+#: loggers/class-options-logger.php:209 loggers/class-options-logger.php:210
+msgid "Disallowed Comment Keys"
+msgstr "Cuvinte cheie pentru comentarii refuzate"
+
+#: loggers/class-options-logger.php:208
+msgid "Comment Moderation"
+msgstr "Moderare comentarii"
+
+#: loggers/class-options-logger.php:164
+msgid "Posts page"
+msgstr "Pagină articole"
+
+#: loggers/class-options-logger.php:163
+msgid "Front page"
+msgstr "Pagina din față"
+
+#: loggers/class-options-logger.php:162
+msgid "Front page displays"
+msgstr "Afișări în pagina din față"
+
+#: loggers/class-options-logger.php:151 loggers/class-options-logger.php:176
+msgid "Allow people to submit comments on new posts"
+msgstr "Permite vizitatorilor să trimită comentarii la articole noi"
+
+#: loggers/class-options-logger.php:147
+msgid "Attempt to notify any blogs linked to from the article"
+msgstr "Încearcă să notifici toate blogurile legate de articol"
+
+#: inc/services/class-channels-settings-page.php:333
+#: loggers/class-options-logger.php:144
+msgid "Password"
+msgstr "Parolă"
+
+#: loggers/class-options-logger.php:139
+msgid "Default Post Category"
+msgstr "Categorie de articole implicită"
+
+#: loggers/class-options-logger.php:136
+msgid "Writing"
+msgstr "Scriere"
+
+#: loggers/class-options-logger.php:137
+msgid "Writing Settings Page"
+msgstr "Pagină setări scriere"
+
+#: loggers/class-options-logger.php:140
+msgid "Default Post Format"
+msgstr "Format implicit pentru articole"
+
+#: loggers/class-options-logger.php:132
+msgid "Site Language"
+msgstr "Limbă site"
+
+#: loggers/class-options-logger.php:131
+msgid "Week Starts On"
+msgstr "Săptămâna începe"
+
+#: loggers/class-options-logger.php:130
+msgid "Time Format"
+msgstr "Format oră"
+
+#: loggers/class-options-logger.php:129
+msgid "Date Format"
+msgstr "Format dată"
+
+#: loggers/class-options-logger.php:128
+msgid "Timezone"
+msgstr "Fus orar"
+
+#: loggers/class-options-logger.php:127
+msgid "New User Default Role"
+msgstr "Rol implicit utilizator nou"
+
+#: loggers/class-options-logger.php:124
+msgid "Anyone can register"
+msgstr "Oricine se poate înregistra"
+
+#: loggers/class-options-logger.php:122
+msgid "New Email Address"
+msgstr "Adresă email nouă"
+
+#: loggers/class-options-logger.php:120
+msgid "Site Icon"
+msgstr "Icon site"
+
+#: loggers/class-options-logger.php:119
+msgid "Tagline"
+msgstr "Slogan"
+
+#: loggers/class-options-logger.php:118
+msgid "Site Title"
+msgstr "Titlu site"
+
+#: loggers/class-options-logger.php:117
+msgid "Site Address (URL)"
+msgstr "Adresă site (URL)"
+
+#: loggers/class-options-logger.php:116
+msgid "WordPress Address (URL)"
+msgstr "Adresă WordPress (URL)"
+
+#: loggers/class-options-logger.php:114
+msgid "General Settings Page"
+msgstr "Pagină Setări generale"
+
+#: loggers/class-categories-logger.php:239 loggers/class-media-logger.php:572
+#: loggers/class-site-editor-logger.php:827
+msgid "Slug"
+msgstr "Descriptor"
+
+#: loggers/class-media-logger.php:560
+msgid "Alternative text"
+msgstr "Text alternativ"
+
+#: loggers/class-media-logger.php:564
+msgid "Caption"
+msgstr "Text asociat"
+
+#: loggers/class-options-logger.php:1299 loggers/class-options-logger.php:1301
+#: loggers/class-options-logger.php:1350 loggers/class-options-logger.php:1354
+#: loggers/class-simple-history-logger.php:180
+msgid "Off"
+msgstr "Dezactivat"
+
+#: loggers/class-options-logger.php:1298 loggers/class-options-logger.php:1302
+#: loggers/class-options-logger.php:1349 loggers/class-options-logger.php:1355
+#: loggers/class-simple-history-logger.php:180
+msgid "On"
+msgstr "Activat"
+
+#: loggers/class-options-logger.php:1082 loggers/class-options-logger.php:1084
+#: loggers/class-options-logger.php:1154 loggers/class-options-logger.php:1156
+#: loggers/class-post-logger.php:2126
+msgid "Excerpt"
+msgstr "Rezumat"
+
+#: loggers/class-options-logger.php:235
+msgid "Thumbnail size height"
+msgstr "Înălțime miniatură"
+
+#: loggers/class-options-logger.php:234
+msgid "Thumbnail size width"
+msgstr "Lățime miniatură"
+
+#: loggers/class-options-logger.php:175
+msgid "Default article visibility"
+msgstr "Vizibilitate implicită articol"
+
+#: loggers/class-options-logger.php:166
+msgid "Discourage search engines from indexing this site"
+msgstr "Descurajează motoarele de căutare să indexeze acest site"
+
+#: loggers/class-options-logger.php:152
+msgid "Update Services"
+msgstr "Servicii de actualizare"
+
+#: loggers/class-options-logger.php:219
+msgid "Email me whenever a comment is held for moderation"
+msgstr "Trimite-mi email când un comentariu este reținut pentru moderare"
+
+#: loggers/class-options-logger.php:206 loggers/class-options-logger.php:212
+msgid "Comment author must have a previously approved comment"
+msgstr "Autorul comentariului trebuie să aibă un comentariu aprobat anterior"
+
+#: loggers/class-options-logger.php:204
+msgid "Comments should be displayed with the"
+msgstr "Comentariile ar trebui afișate cu"
+
+#: loggers/class-options-logger.php:200
+msgid "Break comments into pages"
+msgstr "Împarte comentariile în pagini"
+
+#: loggers/class-options-logger.php:186
+msgid "Automatically close comments on posts older than"
+msgstr "Închide automat comentariile la articole mai vechi de"
+
+#: loggers/class-options-logger.php:182
+msgid "Users must be registered and logged in to comment"
+msgstr "Utilizatorii trebuie să fie înregistrați și autentificați pentru a comenta"
+
+#: loggers/class-options-logger.php:121
+msgid "Administration Email Address"
+msgstr "Adresă email administrator"
+
+#: loggers/class-media-logger.php:551
+msgid "Changed values"
+msgstr "Valori modificate"
+
+#: dropins/class-action-links-dropin.php:50
+msgid "Go to Simple History"
+msgstr "Mergi la Simple History"
+
+#: loggers/class-plugin-logger.php:144
+msgctxt "Plugin failed to update in bulk"
+msgid "Failed to update plugin \"{plugin_name}\""
+msgstr "Actualizarea modulului „{plugin_name}” a eșuat"
+
+#: loggers/class-options-logger.php:1081 loggers/class-options-logger.php:1085
+#: loggers/class-options-logger.php:1153 loggers/class-options-logger.php:1157
+msgid "Full text"
+msgstr "Text întreg"
+
+#: loggers/class-options-logger.php:406
+msgid "Updated setting \"{option_translated}\" on the <a href=\"{option_page_link}\">{option_page_translated}</a>"
+msgstr "Am actualizat setarea „{option_translated}” în <a href=\"{option_page_link}\">{option_page_translated}</a>"
+
+#: loggers/class-options-logger.php:253
+msgid "Tag base"
+msgstr "Prefix etichete"
+
+#: loggers/class-options-logger.php:252
+msgid "Category base"
+msgstr "Prefix categorie"
+
+#: loggers/class-options-logger.php:249
+msgid "Permalink Settings Page"
+msgstr "Pagină setări legături permanente"
+
+#: loggers/class-options-logger.php:240
+msgid "Large size height"
+msgstr "Înălțime mare"
+
+#: loggers/class-options-logger.php:239
+msgid "Large size width"
+msgstr "Lățime mare"
+
+#: loggers/class-options-logger.php:238
+msgid "Medium size height"
+msgstr "Înălțime medie"
+
+#: loggers/class-options-logger.php:237
+msgid "Medium size width"
+msgstr "Lățime medie"
+
+#: loggers/class-options-logger.php:232
+msgid "Media Settings Page"
+msgstr "Pagină setări Media"
+
+#: loggers/class-options-logger.php:214 loggers/class-options-logger.php:217
+msgid "Email me whenever anyone posts a comment"
+msgstr "Trimite-mi email când cineva publică un comentariu"
+
+#: loggers/class-options-logger.php:207
+msgid "Hold a comment in the queue if it contains"
+msgstr "Reține un comentariu în coada de așteptare dacă conține"
+
+#: loggers/class-options-logger.php:205
+msgid "Comments order"
+msgstr "Ordine comentarii"
+
+#: loggers/class-options-logger.php:203
+msgid "Top level comments per page"
+msgstr "Comentarii de nivel superior pe pagină"
+
+#: loggers/class-options-logger.php:198
+msgid "Max depth for threaded comments"
+msgstr "Adâncime maximă pentru comentarii pe fire de discuții"
+
+#: loggers/class-options-logger.php:195
+msgid "Enable threaded (nested) comments"
+msgstr "Activează comentariile pe fire de discuții (imbricate)"
+
+#: loggers/class-options-logger.php:191
+msgid "Show comments cookies opt-in checkbox"
+msgstr "Arată bifa pentru consimțământ cookie în comentarii"
+
+#: loggers/class-options-logger.php:189
+msgid "Days before comments are closed"
+msgstr "Zile înainte de Comentariile sunt închise"
+
+#: loggers/class-options-logger.php:178
+msgid "Comment author must fill out name and email"
+msgstr "Autorul comentariului trebuie să completeze numele și adresa de email"
+
+#: loggers/class-options-logger.php:173
+msgid "Discussion Settings Page"
+msgstr "Pagină setări Discuții"
+
+#: loggers/class-options-logger.php:172
+msgid "Discussion"
+msgstr "Discuții"
+
+#: loggers/class-options-logger.php:161
+msgid "For each article in a feed, show"
+msgstr "Pentru fiecare articol într-un flux, arată"
+
+#: loggers/class-options-logger.php:159
+msgid "Blog pages show at most"
+msgstr "Paginile blogului arată cel mult"
+
+#: loggers/class-options-logger.php:157
+msgid "Reading Settings Page"
+msgstr "Pagină setări Afișare"
+
+#: loggers/class-options-logger.php:156
+msgid "Reading"
+msgstr "Afișare"
+
+#: loggers/class-options-logger.php:145
+msgid "Default Mail Server Port"
+msgstr "Port implicit server de emailuri"
+
+#: loggers/class-options-logger.php:143
+msgid "Login Name"
+msgstr "Nume pentru autentificare"
+
+#: loggers/class-options-logger.php:142
+msgid "Mail Server"
+msgstr "Server de emailuri"
+
+#: loggers/class-options-logger.php:141
+msgid "Post via Email settings (legacy)"
+msgstr "Setări Publică prin email (vechi)"
+
+#: loggers/class-options-logger.php:28
+msgid "Updated setting \"{option}\" on the \"{option_page}\" settings page"
+msgstr "Am actualizat setarea „{option}” în pagina setări „{option_page}”"
+
+#: loggers/class-media-logger.php:41
+msgid "Edited attachment \"{attachment_title}\""
+msgstr "Am editat atașamentul „{attachment_title}”"
+
+#: inc/class-simple-history.php:1077 inc/class-simple-history.php:1086
+#: build/index.js:12
+msgid "Configure failed login attempts"
+msgstr "Configurează încercările de autentificare eșuate"
+
+#: inc/class-simple-history.php:1095
+msgid "Limit logged login attempts"
+msgstr "Limitează încercările de autentificare înregistrate"
+
+#: loggers/class-core-updates-logger.php:27
+msgid "Enabled automatic updates for all new versions of WordPress"
+msgstr "Am activat actualizările automate pentru toate versiunile noi de WordPress"
+
+#: loggers/class-core-updates-logger.php:28
+msgid "Switched to automatic updates for maintenance and security releases of WordPress only"
+msgstr "Am comutat la actualizările automate numai pentru versiunile WordPress lansate pentru mentenanță și securitate"
+
+#: loggers/class-options-logger.php:223
+msgid "Show Avatars"
+msgstr "Arată avatarele"
+
+#: dropins/class-detective-mode-dropin.php:58
+msgid "Detective mode"
+msgstr "Mod detectiv"
+
+#: dropins/class-detective-mode-dropin.php:90
+msgid "Read more about detective mode"
+msgstr "Citește mai multe despre modul detectiv"
+
+#: dropins/class-detective-mode-dropin.php:74
+msgid "Enable detective mode"
+msgstr "Activează modul detectiv"
+
+#: dropins/class-detective-mode-dropin.php:80
+msgid "When enabled, Detective Mode captures in-depth data for each event, including the current <code>$_GET</code>, <code>$_POST</code> values, the current filter name, and much more."
+msgstr "Dacă activezi, modul Detectiv colectează date detaliate pentru fiecare eveniment, inclusiv valorile curente <code>$_GET</code>, <code>$_POST</code>, numele filtrelor curente și multe altele."
+
+#: loggers/class-simple-history-logger.php:117
+msgid "Detective Mode enabled"
+msgstr "Modul Detectiv este activat"
+
+#: loggers/class-user-logger.php:1472
+msgid "Role removed"
+msgstr "Am înlăturat rolul"
+
+#: loggers/class-user-logger.php:1466
+msgid "Role added"
+msgstr "Am adăugat rolul"
+
+#. translators: %s is the slug of the sub tab
+#: inc/services/class-setup-settings-page.php:686
+msgid "Function not found for sub tab \"%1$s\"."
+msgstr "Funcția nu a fost găsită pentru sub-fila „%1$s”."
+
+#: inc/services/class-plugin-list-info.php:44
+msgid "Add licence key to enable updates"
+msgstr "Adaugă cheia de licență pentru a activa actualizările"
+
+#: inc/services/class-licences-settings-page.php:363
+msgid "Enter license key..."
+msgstr "Introdu cheia de licență..."
+
+#: inc/services/class-licences-settings-page.php:229
+msgid "On multisite installations you enter the licence keys on the main site."
+msgstr "Pentru instalările multi-site, introdu cheile de licență pe site-ul principal."
+
+#: inc/class-helpers.php:1128
+msgid "Add-ons"
+msgstr "Suplimente"
+
+#: dropins/class-import-dropin.php:52
+#: templates/email-summary-report-text.php:265
+#: templates/email-summary-report.php:548
+msgid "New"
+msgstr "Nou"
+
+#: inc/services/class-licences-settings-page.php:115
+msgid "License information for add-ons"
+msgstr "Informații despre licențele suplimentelor"
+
+#. translators: 1: link start tag, 2: link end tag
+#: inc/services/class-licences-settings-page.php:565
+msgid "Manage subscriptions and billing for your add-ons at the %1$sCustomer portal%2$s."
+msgstr "Administrezi abonamentele și facturarea pentru suplimentele tale în %1$sportalul Client%2$s."
+
+#. translators: 1: link start tag, 2: link end tag
+#: inc/services/class-licences-settings-page.php:554
+msgid "Manage licences and download your add-ons at the %1$sMy orders%2$s page."
+msgstr "Administrezi licențele și descarci suplimentele în pagina %1$sComenzile mele%2$s."
+
+#: inc/services/class-licences-settings-page.php:132
+msgid "Sites and Billing"
+msgstr "Site-uri și facturare"
+
+#: inc/services/class-setup-settings-page.php:281
+msgid "Items per page"
+msgstr "Elemente per pagină"
+
+#: inc/services/class-licences-settings-page.php:420
+msgid "License key is <strong>active</strong>. "
+msgstr "Cheia de licență este <strong>activă</strong>. "
+
+#: inc/services/class-licences-settings-page.php:476
+msgid "No license found."
+msgstr "Nu am găsit nicio licență."
+
+#: inc/class-addon-plugin.php:457 inc/class-addon-plugin.php:466
+#: build/index-admin-bar.js:1 build/index.js:1
+msgid "Unknown error"
+msgstr "Eroare necunoscută"
+
+#: inc/services/class-licences-settings-page.php:123
+msgid "License Keys"
+msgstr "Chei de licență"
+
+#: inc/services/class-licences-settings-page.php:90
+#: inc/services/class-licences-settings-page.php:91
+msgid "Licences"
+msgstr "Licențe"
+
+#: dropins/class-export-dropin.php:126
+msgid "Export history"
+msgstr "Exportă istoricul"
+
+#. translators: 1 is a link to the WordPress.org plugin review page for Simple
+#. History.
+#: dropins/class-donate-dropin.php:62
+msgid "Consider giving Simple History <a href=\"%1$s\" target=\"_blank\">a nice review at WordPress.org</a> if you find it useful."
+msgstr "Dacă Simple History ți se pare util, ia în considerare să scrii <a href=\"%1$s\" target=\"_blank\">o recenzie favorabilă pe WordPress.org</a>."
+
+#: loggers/class-simple-history-logger.php:43
+msgctxt "Logger: SimpleHistoryLogger"
+msgid "Removed {num_rows} events that were older than {days} days"
+msgstr "Am înlăturat {num_rows} evenimente care erau mai vechi de {days} zile"
+
+#: inc/services/class-setup-settings-page.php:189
+#: inc/services/class-setup-settings-page.php:211
+#: loggers/class-options-logger.php:113
+msgid "General"
+msgstr "Generale"
+
+#: loggers/class-simple-history-logger.php:112
+msgid "Show on dashboard"
+msgstr "Arată în Panou control"
+
+#: loggers/class-simple-history-logger.php:733
+msgid "Changed items"
+msgstr "Elemente modificate"
+
+#: loggers/class-simple-history-logger.php:40
+msgctxt "Logger: SimpleHistoryLogger"
+msgid "Modified settings"
+msgstr "Setări modificate"
+
+#: loggers/class-simple-history-logger.php:114
+msgid "Items on page"
+msgstr "Elemente în pagină"
+
+#: loggers/class-simple-history-logger.php:115
+msgid "Items on dashboard"
+msgstr "Elemente în Panou control"
+
+#: loggers/class-simple-history-logger.php:116
+msgid "RSS feed enabled"
+msgstr "Am activat fluxul RSS"
+
+#: loggers/class-simple-history-logger.php:113
+msgid "Show as a page"
+msgstr "Afișează ca o pagină"
+
+#. translators: %s is a link to the documentation
+#: dropins/class-rss-dropin.php:572
+msgid "Query parameters can be used to control what to include in the feed. <a href=\"%1$s\" class=\"sh-ExternalLink\" target=\"_blank\">View documentation</a>."
+msgstr "Parametrii de interogare pot fi folosiți pentru a controla ce să incluzi în flux. <a href=\"%1$s\" class=\"sh-ExternalLink\" target=\"_blank\">Vezi documentația</a>."
+
+#: loggers/class-simple-history-logger.php:37
+msgid "Logs changes made on the Simple History settings page."
+msgstr "Înregistrează modificările făcute în pagina setări Simple History."
+
+#: loggers/class-simple-history-logger.php:36
+msgctxt "Logger: SimpleHistoryLogger"
+msgid "Using plugin Simple History"
+msgstr "Folosind modulul Simple History"
+
+#: loggers/class-simple-history-logger.php:35
+msgctxt "Logger: SimpleHistoryLogger"
+msgid "Simple History Logger"
+msgstr "Înregistrator Simple History"
+
+#: loggers/class-simple-history-logger.php:42
+msgctxt "Logger: SimpleHistoryLogger"
+msgid "Cleared the log for Simple History ({num_rows_deleted} rows were removed)"
+msgstr "Am golit jurnalul Simple History ({num_rows_deleted} rânduri au fost înlăturate)"
+
+#. translators: %s post title with link.
+#. translators: %s post title.
+#: loggers/class-options-logger.php:619 loggers/class-options-logger.php:644
+#: loggers/class-options-logger.php:680 loggers/class-options-logger.php:690
+msgid "Page %s"
+msgstr "Pagină %s"
+
+#. translators: 1: logger slug.
+#: inc/services/class-loggers-loader.php:119
+msgid "Logger %1$s is missing a name."
+msgstr "Înregistratorul %1$s nu are un nume."
+
+#: loggers/class-plugin-redirection-logger.php:218
+msgctxt "Logger: Redirection"
+msgid "Edited redirection group \"{prev_group_name}\""
+msgstr "Am editat grupul de redirecționare „{prev_group_name}”"
+
+#: loggers/class-privacy-logger.php:48
+msgctxt "Logger: Privacy"
+msgid "Marked personal data erasure request as complete for \"{user_email}\""
+msgstr "Am marcat cererea de ștergere a datelor cu caracter personal ca finalizată pentru „{user_email}”"
+
+#: loggers/class-privacy-logger.php:44
+msgctxt "Logger: Privacy"
+msgid "Marked personal data export request as complete for \"{request_email}\""
+msgstr "Am marcat cererea de export a datelor cu caracter personal ca finalizată pentru „{request_email}”"
+
+#: loggers/class-categories-logger.php:240
+#: loggers/class-categories-logger.php:253 loggers/class-media-logger.php:568
+#: build/index.js:7
+msgid "Description"
+msgstr "Descriere"
+
+#: inc/class-stats-view.php:812 inc/services/class-post-history-column.php:433
+msgid "Deleted"
+msgstr "Șters"
+
+#: loggers/class-plugin-beaver-builder-logger.php:19
+msgctxt "Logger: Plugin Beaver Builder"
+msgid "Plugin: Beaver Builder Logger"
+msgstr "Modul: înregistrator Beaver Builder"
+
+#: loggers/class-plugin-acf-logger.php:53
+msgctxt "Logger: Plugin ACF"
+msgid "Plugin: Advanced Custom Fields Logger"
+msgstr "Modul: înregistrator Advanced Custom Fields"
+
+#: loggers/class-file-edits-logger.php:23
+msgid "Logs edits to theme and plugin files"
+msgstr "Înregistrează editările la fișierele temelor și modulelor"
+
+#: loggers/class-file-edits-logger.php:22
+msgctxt "Logger: FileEditsLogger"
+msgid "File edits Logger"
+msgstr "Înregistrator editări de fișiere"
+
+#: loggers/class-translations-logger.php:24
+msgctxt "Logger: Translations"
+msgid "Translation Logger"
+msgstr "Înregistrator traduceri"
+
+#: loggers/class-privacy-logger.php:34
+msgctxt "Logger: privacy"
+msgid "Privacy Logger"
+msgstr "Înregistrator confidențialitate"
+
+#: loggers/class-plugin-jetpack-logger.php:24
+msgctxt "Logger: Jetpack"
+msgid "Plugin: Jetpack Logger"
+msgstr "Modul: înregistrator Jetpack"
+
+#: loggers/class-available-updates-logger.php:30
+msgid "Logs found updates to WordPress, plugins, and themes"
+msgstr "Înregistrează actualizările găsite pentru WordPress, module și teme"
+
+#: loggers/class-available-updates-logger.php:28
+msgctxt "AvailableUpdatesLogger"
+msgid "Available Updates Logger"
+msgstr "Înregistrator actualizări disponibile"
+
+#: loggers/class-plugin-limit-login-attempts-logger.php:25
+msgctxt "Logger: Plugin Limit Login Attempts"
+msgid "Plugin: Limit Login Attempts Logger"
+msgstr "Modul: înregistrator Limit Login Attempts"
+
+#: loggers/class-plugin-redirection-logger.php:200
+msgctxt "Logger: Redirection"
+msgid "Plugin: Redirection Logger"
+msgstr "Modul: înregistrator Redirection"
+
+#: loggers/class-plugin-redirection-logger.php:201
+msgctxt "Logger: Redirection"
+msgid "Logs edits in the Redirection plugin"
+msgstr "Înregistrează editările din modulul Redirection"
+
+#: loggers/class-categories-logger.php:26
+msgid "Logs changes to categories, tags, and taxonomies"
+msgstr "Înregistrează modificările la categorii, etichete și taxonomii"
+
+#: inc/services/class-message-control-settings-page-teaser.php:240
+#: loggers/class-comments-logger.php:27
+msgid "Comments Logger"
+msgstr "Înregistrator comentarii"
+
+#: loggers/class-core-updates-logger.php:19
+msgid "Core Updates Logger"
+msgstr "Înregistrator actualizări la nucleu"
+
+#: loggers/class-comments-logger.php:28
+msgid "Logs comments, and modifications to them"
+msgstr "Înregistrează comentariile și modificările făcute la ele"
+
+#: inc/services/class-message-control-settings-page-teaser.php:216
+#: loggers/class-plugin-logger.php:72
+msgid "Plugin Logger"
+msgstr "Înregistrator module"
+
+#: inc/services/class-message-control-settings-page-teaser.php:234
+#: loggers/class-options-logger.php:24
+msgid "Options Logger"
+msgstr "Înregistrator opțiuni"
+
+#: loggers/class-menu-logger.php:27
+msgid "Menu Logger"
+msgstr "Înregistrator meniuri"
+
+#: loggers/class-menu-logger.php:28
+msgid "Logs menu edits"
+msgstr "Înregistrează editările la meniuri"
+
+#: loggers/class-options-logger.php:25
+msgid "Logs updates to WordPress settings"
+msgstr "Înregistrează actualizările la setările WordPress"
+
+#: loggers/class-plugin-logger.php:73
+msgid "Logs plugin installs, uninstalls and updates"
+msgstr "Înregistrează instalările, dezinstalările și actualizările pentru module"
+
+#: loggers/class-theme-logger.php:54
+msgid "Logs theme edits"
+msgstr "Înregistrează editările la teme"
+
+#: inc/services/class-message-control-settings-page-teaser.php:222
+#: loggers/class-theme-logger.php:53
+msgid "Theme Logger"
+msgstr "Înregistrator teme"
+
+#: loggers/class-post-logger.php:70
+msgid "Logs the creation and modification of posts and pages"
+msgstr "Înregistrează crearea și modificarea articolelor și paginilor"
+
+#: inc/services/class-message-control-settings-page-teaser.php:210
+#: loggers/class-post-logger.php:69
+msgid "Post Logger"
+msgstr "Înregistrator articole"
+
+#: loggers/class-user-logger.php:1347
+msgctxt "User logger"
+msgid "Language"
+msgstr "Limbă"
+
+#: loggers/class-user-logger.php:1344
+msgctxt "User logger"
+msgid "Don't show"
+msgstr "Nu arăta"
+
+#: loggers/class-user-logger.php:1343
+msgctxt "User logger"
+msgid "Show"
+msgstr "Arată"
+
+#: loggers/class-user-logger.php:1341
+msgctxt "User logger"
+msgid "Toolbar"
+msgstr "Bară de unelte"
+
+#: loggers/class-user-logger.php:1329 loggers/class-user-logger.php:1338
+msgctxt "User logger"
+msgid "Disable"
+msgstr "Dezactivează"
+
+#: loggers/class-user-logger.php:1328 loggers/class-user-logger.php:1337
+msgctxt "User logger"
+msgid "Enable"
+msgstr "Activează"
+
+#: loggers/class-user-logger.php:82
+msgctxt "User updates the role for a user"
+msgid "Changed role for user \"{edited_user_login}\" to \"{new_role}\" from \"{old_role}\""
+msgstr "Am schimbat rolul pentru utilizatorul „{edited_user_login}” din „{old_role}” în „{new_role}”"
+
+#: loggers/class-user-logger.php:102
+msgctxt "User add new application password"
+msgid "Added application password \"{application_password_name}\" for user \"{edited_user_login}\""
+msgstr "Am adăugat parola pentru aplicații „{application_password_name}” pentru utilizatorul „{edited_user_login}”"
+
+#: loggers/class-user-logger.php:107
+msgctxt "User revoke application password"
+msgid "Revoked application password \"{application_password_name}\" for user \"{edited_user_login}\""
+msgstr "Am revocat parola pentru aplicații „{application_password_name}” pentru utilizatorul „{edited_user_login}”"
+
+#: loggers/class-user-logger.php:164
+msgctxt "User logger: search"
+msgid "User application password created"
+msgstr "Am creat parola pentru aplicații pentru utilizator"
+
+#: loggers/class-user-logger.php:158
+msgctxt "User logger: search"
+msgid "User role changes"
+msgstr "Modificări la roluri de utilizator"
+
+#: loggers/class-user-logger.php:167
+msgctxt "User logger: search"
+msgid "User application password deletion"
+msgstr "Ștergerea parolei pentru aplicații pentru utilizator"
+
+#: loggers/class-user-logger.php:1404 loggers/class-user-logger.php:1410
+msgid "Site Default"
+msgstr "Implicită site"
+
+#: loggers/class-media-logger.php:36
+msgid "Media/Attachments Logger"
+msgstr "Înregistrator Media/atașamente"
+
+#: loggers/class-media-logger.php:37
+msgid "Logs media uploads and edits"
+msgstr "Înregistrează încărcările și editările în Media"
+
+#: loggers/class-theme-logger.php:59
+msgid "Deleted theme \"{theme_name}\""
+msgstr "Am șters tema „{theme_name}”"
+
+#: loggers/class-theme-logger.php:58
+msgid "Installed theme \"{theme_name}\" by {theme_author}"
+msgstr "Am instalat tema „{theme_name}” de {theme_author}"
+
+#: loggers/class-media-logger.php:423
+msgid "Uploaded {post_type} <a href=\"{edit_link}\">\"{attachment_title}\"</a> to {attachment_parent_post_type} \"{attachment_parent_title}\""
+msgstr "Am încărcat (post_type) <a href=\"{edit_link}\">{attachment_title}</a> în {attachment_parent_post_type} „{attachment_parent_title}”"
+
+#: loggers/class-media-logger.php:420
+msgid "Uploaded {post_type} <a href=\"{edit_link}\">\"{attachment_title}\"</a> to {attachment_parent_post_type} <a href=\"{attachment_parent_edit_link}\">\"{attachment_parent_title}\"</a>"
+msgstr "Am încărcat (post_type) <a href=\"{edit_link}\">{attachment_title}</a> în {attachment_parent_post_type} <a href=\"{attachment_parent_edit_link}\">„{attachment_parent_title}”</a>"
+
+#: loggers/class-user-logger.php:97
+msgctxt "User clicks confirm admin email on admin email confirm screen"
+msgid "Verified that administration email for website is correct"
+msgstr "Am verificat dacă adresa administrativă de email pentru site este corectă"
+
+#. translators: %s list of links to ipinfo.io with IP:s as link labels.
+#: loggers/class-logger.php:615
+msgid "IP Addresses %1$s"
+msgstr "Adrese IP %1$s"
+
+#. translators: %s link to ipinfo.io with first IP as link label.
+#: loggers/class-logger.php:587
+msgid "IP Address %1$s"
+msgstr "Adresă IP %1$s"
+
+#: loggers/class-plugin-wp-crontrol-logger.php:438
+msgctxt "PluginWPCrontrolLogger"
+msgid "Display Name"
+msgstr "Nume de afișat"
+
+#: loggers/class-plugin-wp-crontrol-logger.php:437
+msgctxt "PluginWPCrontrolLogger"
+msgid "Interval"
+msgstr "Interval"
+
+#: loggers/class-plugin-wp-crontrol-logger.php:436
+msgctxt "PluginWPCrontrolLogger"
+msgid "Name"
+msgstr "Nume"
+
+#: loggers/class-plugin-wp-crontrol-logger.php:411
+#: loggers/class-plugin-wp-crontrol-logger.php:416
+msgctxt "PluginWPCrontrolLogger"
+msgid "Recurrence"
+msgstr "Recurență"
+
+#: loggers/class-plugin-wp-crontrol-logger.php:395
+#: loggers/class-plugin-wp-crontrol-logger.php:403
+msgctxt "PluginWPCrontrolLogger"
+msgid "Next Run"
+msgstr "Următoarea rulare"
+
+#: loggers/class-plugin-wp-crontrol-logger.php:379
+#: loggers/class-plugin-wp-crontrol-logger.php:387
+msgctxt "PluginWPCrontrolLogger"
+msgid "Arguments"
+msgstr "Argumente"
+
+#: loggers/class-plugin-wp-crontrol-logger.php:371
+msgctxt "PluginWPCrontrolLogger"
+msgid "Hook"
+msgstr "Cârlig"
+
+#: loggers/class-plugin-wp-crontrol-logger.php:29
+msgctxt "PluginWPCrontrolLogger"
+msgid "Logs management of cron events"
+msgstr "Înregistrează administrarea evenimentelor cron"
+
+#: loggers/class-plugin-wp-crontrol-logger.php:30
+msgctxt "PluginWPCrontrolLogger"
+msgid "Using plugin WP Crontrol"
+msgstr "Folosind modulul WP Control"
+
+#: loggers/class-plugin-wp-crontrol-logger.php:33
+msgctxt "PluginWPCrontrolLogger"
+msgid "Added cron event \"{event_hook}\""
+msgstr "Am adăugat evenimentul cron „{event_hook}”"
+
+#: loggers/class-plugin-wp-crontrol-logger.php:34
+msgctxt "PluginWPCrontrolLogger"
+msgid "Manually ran cron event \"{event_hook}\""
+msgstr "Am rulat manual evenimentul cron „{event_hook}”"
+
+#: loggers/class-plugin-wp-crontrol-logger.php:117
+#: loggers/class-plugin-wp-crontrol-logger.php:178
+#: loggers/class-plugin-wp-crontrol-logger.php:276
+#: loggers/class-plugin-wp-crontrol-logger.php:286
+#: loggers/class-plugin-wp-crontrol-logger.php:385
+msgctxt "PluginWPCrontrolLogger"
+msgid "None"
+msgstr "Niciunul"
+
+#: loggers/class-plugin-wp-crontrol-logger.php:41
+msgctxt "PluginWPCrontrolLogger"
+msgid "Deleted cron schedule \"{schedule_name}\""
+msgstr "Am șters programarea cron „{schedule_name}”"
+
+#: loggers/class-plugin-wp-crontrol-logger.php:40
+msgctxt "PluginWPCrontrolLogger"
+msgid "Added cron schedule \"{schedule_name}\""
+msgstr "Am adăugat programarea cron „{schedule_name}”"
+
+#: loggers/class-plugin-wp-crontrol-logger.php:39
+msgctxt "PluginWPCrontrolLogger"
+msgid "Edited cron event \"{event_hook}\""
+msgstr "Am editat evenimentul cron „{event_hook}”"
+
+#: loggers/class-plugin-wp-crontrol-logger.php:36
+msgctxt "PluginWPCrontrolLogger"
+msgid "Deleted all \"{event_hook}\" cron events"
+msgstr "Am șters toate evenimentele cron „{event_hook}”"
+
+#: loggers/class-plugin-wp-crontrol-logger.php:35
+msgctxt "PluginWPCrontrolLogger"
+msgid "Deleted cron event \"{event_hook}\""
+msgstr "Am șters evenimentul cron „{event_hook}”"
+
+#: loggers/class-plugin-logger.php:162
+msgctxt "Plugin was enabled for auto-updates"
+msgid "Disabled auto-updates for plugin \"{plugin_name}\""
+msgstr "Am dezactivat actualizările automate pentru modulul „{plugin_name}”"
+
+#: loggers/class-plugin-logger.php:157
+msgctxt "Plugin was enabled for auto-updates"
+msgid "Enabled auto-updates for plugin \"{plugin_name}\""
+msgstr "Am activat actualizările automate pentru modulul „{plugin_name}”"
+
+#: loggers/class-plugin-beaver-builder-logger.php:44
+msgid "Beaver Builder settings saved"
+msgstr "Am salvat setările Beaver Builder"
+
+#: loggers/class-plugin-beaver-builder-logger.php:40
+msgid "Draft \"{layout_name}\" updated"
+msgstr "Am actualizat ciorna „{layout_name}”"
+
+#: loggers/class-plugin-beaver-builder-logger.php:36
+msgid "Template \"{layout_name}\" updated"
+msgstr "Am actualizat șablonul „{layout_name}”"
+
+#: loggers/class-plugin-beaver-builder-logger.php:32
+msgid "Layout \"{layout_name}\" updated"
+msgstr "Am actualizat aranjamentul „{layout_name}”"
+
+#: loggers/class-plugin-beaver-builder-logger.php:25
+msgctxt "Logger: Plugin Beaver Builder"
+msgid "Using plugin Beaver Builder"
+msgstr "Folosind modulul Beaver Builder"
+
+#: loggers/class-plugin-beaver-builder-logger.php:20
+msgctxt "Logger: Plugin Beaver Builder"
+msgid "Logs various things in Beaver Builder"
+msgstr "Înregistrează diverse lucruri din Beaver Builder"
+
+#: loggers/class-categories-logger.php:34
+msgctxt "Categories logger: search"
+msgid "Categories"
+msgstr "Categorii"
+
+#: loggers/class-categories-logger.php:43
+msgctxt "Category logger: search"
+msgid "Term edited"
+msgstr "Termen editat"
+
+#: loggers/class-categories-logger.php:40
+msgctxt "Category logger: search"
+msgid "Term deleted"
+msgstr "Termen șters"
+
+#: loggers/class-categories-logger.php:37
+msgctxt "Category logger: search"
+msgid "Term created"
+msgstr "Termen creat"
+
+#: loggers/class-categories-logger.php:35
+msgctxt "Category logger: search"
+msgid "All category activity"
+msgstr "Toată activitatea pentru categorii"
+
+#: loggers/class-translations-logger.php:28
+msgctxt "Logger: Translations"
+msgid "Updated translations for \"{name}\" ({language})"
+msgstr "Am actualizat traducerile pentru „{name}” ({language})"
+
+#: loggers/class-translations-logger.php:25
+msgctxt "Logger: Translations"
+msgid "Log WordPress translation related things"
+msgstr "Înregistrează lucrurile legate de traduceri în WordPress"
+
+#: loggers/class-plugin-jetpack-logger.php:30
+msgctxt "Logger: Jetpack"
+msgid "Deactivated Jetpack module \"{module_name}\""
+msgstr "Am dezactivat extensia Jetpack „{module_name}”"
+
+#: loggers/class-plugin-jetpack-logger.php:29
+msgctxt "Logger: Jetpack"
+msgid "Activated Jetpack module \"{module_name}\""
+msgstr "Am activat extensia Jetpack „{module_name}”"
+
+#: loggers/class-plugin-jetpack-logger.php:27
+msgctxt "Logger: Jetpack"
+msgid "Using plugin Jetpack"
+msgstr "Folosind modulul Jetpack"
+
+#: loggers/class-plugin-jetpack-logger.php:25
+msgctxt "Logger: Jetpack"
+msgid "Log Jetpack settings changes"
+msgstr "Înregistrează modificările la setările Jetpack"
+
+#: loggers/class-privacy-logger.php:35
+msgctxt "Logger: Privacy"
+msgid "Log WordPress privacy related things"
+msgstr "Înregistrează lucrurile legate de confidențialitate în WordPress"
+
+#: loggers/class-privacy-logger.php:38
+msgctxt "Logger: Privacy"
+msgid "Created a new privacy page \"{new_post_title}\""
+msgstr "Am creat o pagină Politică de confidențialitate nouă „{new_post_title}”"
+
+#: loggers/class-privacy-logger.php:39
+msgctxt "Logger: Privacy"
+msgid "Set privacy page to page \"{new_post_title}\""
+msgstr "Am setat pagina Politică de confidențialitate la pagina „{new_post_title}”"
+
+#: loggers/class-privacy-logger.php:49
+msgctxt "Logger: Privacy"
+msgid "Removed personal data removal request for \"{user_email}\""
+msgstr "Am înlăturat cererea de ștergere a datelor cu caracter personal pentru „{user_email}”"
+
+#: loggers/class-privacy-logger.php:50
+msgctxt "Logger: Privacy"
+msgid "Erased personal data for \"{user_email}\""
+msgstr "Am șters datele cu caracter personal pentru „{user_email}”"
+
+#: loggers/class-privacy-logger.php:47
+msgctxt "Logger: Privacy"
+msgid "Confirmed personal data erasure request for \"{user_email}\""
+msgstr "Am confirmat cererea de ștergere a datelor cu caracter personal pentru  „{user_email}”"
+
+#: loggers/class-privacy-logger.php:46
+msgctxt "Logger: Privacy"
+msgid "Added personal data erasure request for \"{user_email}\""
+msgstr "Am adăugat cererea de ștergere a datelor cu caracter personal pentru „{user_email}”"
+
+#: loggers/class-privacy-logger.php:45
+msgctxt "Logger: Privacy"
+msgid "Removed data export request for \"{user_email}\""
+msgstr "Am înlăturat cererea de export a datelor pentru „{user_email}”"
+
+#: loggers/class-privacy-logger.php:43
+msgctxt "Logger: Privacy"
+msgid "Confirmed personal data export request for \"{user_email}\""
+msgstr "Am confirmat cererea de export a datelor cu caracter personal pentru „{user_email}”"
+
+#: loggers/class-privacy-logger.php:42
+msgctxt "Logger: Privacy"
+msgid "Sent email with personal data export download info for user \"{user_email}\""
+msgstr "Am trimis un email cu informații despre descărcarea exportului de date cu caracter personal pentru utilizatorul „{user_email}”"
+
+#: loggers/class-privacy-logger.php:41
+msgctxt "Logger: Privacy"
+msgid "Downloaded personal data export file for user \"{user_email}\""
+msgstr "Am descărcat fișierul de export cu datele cu caracter personal pentru utilizatorul „{user_email}”"
+
+#: loggers/class-plugin-redirection-logger.php:1107
+msgctxt "Logger: Redirection"
+msgid "Source URL"
+msgstr "URL sursă"
+
+#: loggers/class-plugin-redirection-logger.php:217
+msgctxt "Logger: Redirection"
+msgid "Added redirection group \"{group_name}\""
+msgstr "Am adăugat grupul de redirecționare „{group_name}”"
+
+#: loggers/class-plugin-redirection-logger.php:214
+msgctxt "Logger: Redirection"
+msgid "Updated redirection options"
+msgstr "Am actualizat opțiunile pentru redirecționare"
+
+#: loggers/class-plugin-redirection-logger.php:1111
+msgctxt "Logger: Redirection"
+msgid "Target"
+msgstr "Destinație"
+
+#. translators: %1$s is the label name.
+#: loggers/class-plugin-acf-logger.php:716
+msgctxt "Logger: Plugin ACF"
+msgid "Label: %1$s"
+msgstr "Etichetă: %1$s"
+
+#: loggers/class-plugin-acf-logger.php:703
+msgctxt "Logger: Plugin ACF"
+msgid "Type: "
+msgstr "Tip: "
+
+#: loggers/class-plugin-acf-logger.php:700
+msgctxt "Logger: Plugin ACF"
+msgid "Label: "
+msgstr "Etichetă: "
+
+#: loggers/class-plugin-acf-logger.php:697
+msgctxt "Logger: Plugin ACF"
+msgid "Key: "
+msgstr "Cheie: "
+
+#: loggers/class-plugin-acf-logger.php:694
+msgctxt "Logger: Plugin ACF"
+msgid "Parent: "
+msgstr "Părinte: "
+
+#: loggers/class-plugin-acf-logger.php:691
+msgctxt "Logger: Plugin ACF"
+msgid "Name: "
+msgstr "Nume: "
+
+#: loggers/class-plugin-acf-logger.php:624
+msgctxt "Logger: Plugin ACF"
+msgid "Hide on screen"
+msgstr "Ascunde pe ecran"
+
+#: loggers/class-plugin-acf-logger.php:573
+msgctxt "Logger: Plugin ACF"
+msgid "Style"
+msgstr "Stil"
+
+#: loggers/class-plugin-acf-logger.php:570
+msgctxt "Logger: Plugin ACF"
+msgid "Active"
+msgstr "Activ"
+
+#: loggers/class-plugin-acf-logger.php:567
+msgctxt "Logger: Plugin ACF"
+msgid "Position"
+msgstr "Poziție"
+
+#: loggers/class-plugin-acf-logger.php:564
+msgctxt "Logger: Plugin ACF"
+msgid "Menu order"
+msgstr "Ordinea din meniu"
+
+#: loggers/class-plugin-acf-logger.php:561
+msgctxt "Logger: Plugin ACF"
+msgid "Description"
+msgstr "Descriere"
+
+#: loggers/class-plugin-acf-logger.php:558
+msgctxt "Logger: Plugin ACF"
+msgid "Label placement"
+msgstr "Plasare etichetă"
+
+#: loggers/class-plugin-acf-logger.php:555
+msgctxt "Logger: Plugin ACF"
+msgid "Instruction placement"
+msgstr "Plasare instrucțiuni"
+
+#: loggers/class-plugin-acf-logger.php:748
+msgctxt "Logger: Plugin ACF"
+msgid "Modified field"
+msgstr "Câmp modificat"
+
+#: loggers/class-plugin-acf-logger.php:679
+msgctxt "Logger: Plugin ACF"
+msgid "Added field"
+msgid_plural "Added fields"
+msgstr[0] "Câmp adăugat"
+msgstr[1] "Câmpuri adăugate"
+msgstr[2] "Câmpuri adăugate"
+
+#: loggers/class-plugin-acf-logger.php:652
+msgctxt "Logger: Plugin ACF"
+msgid "Deleted field"
+msgid_plural "Deleted fields"
+msgstr[0] "Câmp șters"
+msgstr[1] "Câmpuri șterse"
+msgstr[2] "Câmpuri șterse"
+
+#: loggers/class-plugin-acf-logger.php:605
+msgctxt "Logger: Plugin ACF"
+msgid "Checked"
+msgstr "Bifat"
+
+#: loggers/class-plugin-acf-logger.php:613
+msgctxt "Logger: Plugin ACF"
+msgid "Unchecked"
+msgstr "Nebifat"
+
+#: loggers/class-plugin-acf-logger.php:55
+msgctxt "Logger: Plugin ACF"
+msgid "Using plugin ACF"
+msgstr "Folosind modulul ACF"
+
+#: loggers/class-plugin-acf-logger.php:54
+msgctxt "Logger: Plugin ACF"
+msgid "Logs ACF stuff"
+msgstr "Înregistrează lucrurile ACF"
+
+#: loggers/class-categories-logger.php:343
+msgctxt "Categories logger: detailed plain text output for edited term"
+msgid "Edited term <a href=\"{term_edit_link}\">\"{to_term_name}\"</a> in taxonomy <a href=\"{tax_edit_link}\">\"{toTermTaxonomySlugOrName}\"</a>"
+msgstr "Am editat termenul <a href=\"{term_edit_link}\">{to_term_name}</a> în taxonomia <a href=\"{tax_edit_link}\">„toTermTaxonomySlugOrName}”</a>"
+
+#: loggers/class-categories-logger.php:337
+msgctxt "Categories logger: detailed plain text output for deleted term"
+msgid "Deleted term \"{term_name}\" from taxonomy <a href=\"{tax_edit_link}\">\"{termTaxonomySlugOrName}\"</a>"
+msgstr "Am șters termenul „{term_name}” din taxonomia <a href=\"{tax_edit_link}\">„{termTaxonomySlugOrName}”</a>"
+
+#: loggers/class-categories-logger.php:331
+msgctxt "Categories logger: detailed plain text output for created term"
+msgid "Added term <a href=\"{term_edit_link}\">\"{term_name}\"</a> in taxonomy <a href=\"{tax_edit_link}\">\"{termTaxonomySlugOrName}\"</a>"
+msgstr "Am adăugat termenul <a href=\"{term_edit_link}\">{term_name}</a> în taxonomia <a href=\"{tax_edit_link}\">„{termTaxonomySlugOrName}”</a>"
+
+#: loggers/class-post-logger.php:2329
+msgid "Featured image"
+msgstr "Imagine reprezentativă"
+
+#. translators: 1: WordPress version
+#: inc/oldversions.php:31
+msgid "Simple History requires WordPress version 6.3 or higher (you have version %s)."
+msgstr "Simple History are nevoie de WordPress versiunea 6.3 sau de una ulterioară (acum folosești versiunea %s)."
+
+#: loggers/class-plugin-logger.php:151
+msgctxt "Plugin was disabled because of an error"
+msgid "Deactivated plugin \"{plugin_slug}\" because of an error (\"{deactivation_reason}\")."
+msgstr "Am dezactivat modulul „{plugin_slug}” din cauza unei erori („{deactivation_reason}”)."
+
+#: loggers/class-file-edits-logger.php:32
+msgctxt "Plugin logger: file edits"
+msgid "All file edits"
+msgstr "Toate editările de fișiere"
+
+#: inc/services/wp-cli-commands/class-wp-cli-list-command.php:312
+msgid "Error: parameter \"count\" must be a number"
+msgstr "Eroare: parametrul „count” trebuie să fie un număr"
+
+#: loggers/class-file-edits-logger.php:178
+msgid "File contents"
+msgstr "Conținut fișiere"
+
+#: loggers/class-file-edits-logger.php:34
+msgctxt "Plugin logger: file edits"
+msgid "Edited theme files"
+msgstr "Fișiere temă editate"
+
+#: loggers/class-file-edits-logger.php:31
+msgctxt "Plugin logger: file edits"
+msgid "Edited theme and plugin files"
+msgstr "Am editat fișierele temelor și modulelor"
+
+#: loggers/class-file-edits-logger.php:27
+msgid "Edited file \"{file_name}\" in plugin \"{plugin_name}\""
+msgstr "Am editat fișierul „{file_name}” în modulul „{plugin_name}”"
+
+#: loggers/class-file-edits-logger.php:26
+msgid "Edited file \"{file_name}\" in theme \"{theme_name}\""
+msgstr "Am editat fișierul „{file_name}” în tema „{theme_name}”"
+
+#: loggers/class-plugin-duplicate-post-logger.php:125
+msgctxt "Logger: Plugin Duplicate Post"
+msgid "Cloned {duplicated_post_post_type_singular_name} <a href=\"{duplicated_post_edit_link}\">\"{duplicated_post_title}\"</a> to <a href=\"{new_post_edit_link}\">a new {duplicated_post_post_type_singular_name}</a>"
+msgstr "Am clonat {duplicated_post_post_type_singular_name} <a href=\"{duplicated_post_edit_link}\">„{duplicated_post_title}”</a> într-un <a href=\"{new_post_edit_link}\">nou {duplicated_post_post_type_singular_name}</a>"
+
+#: loggers/class-plugin-duplicate-post-logger.php:34
+msgctxt "Logger: Plugin Duplicate Post"
+msgid "Cloned \"{duplicated_post_title}\" to a new post"
+msgstr "Am clonat „{duplicated_post_title}” într-un articol nou"
+
+#: loggers/class-plugin-duplicate-post-logger.php:31
+msgctxt "Logger: Plugin Duplicate Post"
+msgid "Using plugin Yoast Duplicate Post"
+msgstr "Folosind modulul Yoast Duplicate Post"
+
+#: loggers/class-plugin-duplicate-post-logger.php:26
+msgctxt "Logger: Plugin Duplicate Post"
+msgid "Logs posts and pages cloned using plugin Duplicate Post"
+msgstr "Înregistrează articolele și paginile clonate folosind modulul Duplicate Post"
+
+#: inc/services/class-setup-settings-page.php:451
+msgid "Number of items per page on the dashboard"
+msgstr "Număr de elemente per pagină în Panou control"
+
+#: inc/services/class-setup-settings-page.php:405
+msgid "Number of items per page on the log page"
+msgstr "Număr de elemente per pagină în pagina Jurnal"
+
+#: loggers/class-plugin-redirection-logger.php:216
+msgctxt "Logger: Redirection"
+msgid "Removed all redirection options and deactivated plugin"
+msgstr "Am înlăturat toate opțiunile de redirecționare și am dezactivat modulul"
+
+#: loggers/class-plugin-redirection-logger.php:205
+msgctxt "Logger: Redirection"
+msgid "Added a redirection for URL \"{source_url}\""
+msgstr "Am adăugat o redirecționare pentru URL-ul „{source_url}”"
+
+#: loggers/class-plugin-redirection-logger.php:206
+msgctxt "Logger: Redirection"
+msgid "Edited redirection for URL \"{prev_source_url}\""
+msgstr "Am editat redirecționarea pentru URL-ul „{prev_source_url}”"
+
+#: loggers/class-plugin-redirection-logger.php:207
+msgctxt "Logger: Redirection"
+msgid "Enabled redirection for {items_count} URL(s)"
+msgstr "Am activat redirecționarea pentru {items_count} URL (URL-uri)"
+
+#: loggers/class-plugin-redirection-logger.php:208
+msgctxt "Logger: Redirection"
+msgid "Disabled redirection for {items_count} URL(s)"
+msgstr "Am dezactivat redirecționarea pentru {items_count} URL (URL-uri)"
+
+#: loggers/class-plugin-redirection-logger.php:209
+msgctxt "Logger: Redirection"
+msgid "Deleted redirection for {items_count} URL(s)"
+msgstr "Am șters redirecționarea pentru {items_count} URL (URL-uri)"
+
+#: loggers/class-available-updates-logger.php:327
+msgid "Available version"
+msgstr "Versiune disponibilă"
+
+#: loggers/class-available-updates-logger.php:329
+msgid "Installed version"
+msgstr "Versiune instalată"
+
+#: loggers/class-available-updates-logger.php:45
+msgctxt "Plugin logger: updates found"
+msgid "Plugin updates found"
+msgstr "Am găsit actualizări pentru module"
+
+#: loggers/class-available-updates-logger.php:48
+msgctxt "Plugin logger: updates found"
+msgid "Theme updates found"
+msgstr "Am găsit actualizări pentru temă"
+
+#: loggers/class-available-updates-logger.php:42
+msgctxt "Plugin logger: updates found"
+msgid "WordPress updates found"
+msgstr "Am găsit actualizări pentru WordPress"
+
+#: loggers/class-available-updates-logger.php:40
+msgctxt "Plugin logger: updates found"
+msgid "All found updates"
+msgstr "Toate actualizările găsite"
+
+#: loggers/class-available-updates-logger.php:39
+msgctxt "Plugin logger: updates found"
+msgid "WordPress and plugins updates found"
+msgstr "Am găsit actualizări pentru WordPress și module"
+
+#: loggers/class-available-updates-logger.php:35
+msgid "Found an update to theme \"{theme_name}\""
+msgstr "Am găsit o actualizare pentru tema „{theme_name}”"
+
+#: loggers/class-available-updates-logger.php:34
+msgid "Found an update to plugin \"{plugin_name}\""
+msgstr "Am găsit o actualizare pentru modulul „{plugin_name}”"
+
+#: loggers/class-available-updates-logger.php:33
+msgid "Found an update to WordPress"
+msgstr "Am găsit o actualizare pentru WordPress"
+
+#: loggers/class-theme-logger.php:84
+msgctxt "Theme logger: search"
+msgid "Installed themes"
+msgstr "Teme instalate"
+
+#: loggers/class-theme-logger.php:81
+msgctxt "Theme logger: search"
+msgid "Deleted themes"
+msgstr "Teme șterse"
+
+#: loggers/class-theme-logger.php:76
+msgctxt "Theme logger: search"
+msgid "Updated themes"
+msgstr "Teme actualizate"
+
+#: loggers/class-plugin-logger.php:107
+msgctxt "Plugin update failed"
+msgid "Failed to update plugin \"{plugin_name}\""
+msgstr "Actualizarea modulului „{plugin_name}” a eșuat"
+
+#. translators: %s time the IP was blocked, e.g. 2 hours.
+#: loggers/class-plugin-limit-login-attempts-logger.php:234
+msgctxt "Logger: Plugin Limit Login Attempts"
+msgid "IP was blocked for %s"
+msgstr "IP-ul a fost blocat pentru %s"
+
+#: loggers/class-plugin-limit-login-attempts-logger.php:35
+msgctxt "Logger: Plugin Limit Login Attempts"
+msgid "Updated options"
+msgstr "Opțiuni actualizate"
+
+#: loggers/class-plugin-limit-login-attempts-logger.php:34
+msgctxt "Logger: Plugin Limit Login Attempts"
+msgid "Cleared current lockouts"
+msgstr "Blocări curente șterse"
+
+#: loggers/class-plugin-limit-login-attempts-logger.php:33
+msgctxt "Logger: Plugin Limit Login Attempts"
+msgid "Reset lockout count"
+msgstr "Număr de blocări resetate"
+
+#: loggers/class-plugin-limit-login-attempts-logger.php:32
+msgctxt "Logger: Plugin Limit Login Attempts"
+msgid "Cleared IP log"
+msgstr "Jurnale IP șterse"
+
+#: loggers/class-plugin-limit-login-attempts-logger.php:30
+msgctxt "Logger: Plugin Limit Login Attempts"
+msgid "Failed login attempt from whitelisted IP"
+msgstr "Încercare de autentificare eșuată de la un IP înregistrat în lista albă"
+
+#: loggers/class-plugin-limit-login-attempts-logger.php:27
+msgctxt "Logger: Plugin Limit Login Attempts"
+msgid "Using plugin Limit Login Attempts"
+msgstr "Folosind modulul Limit Login Attempts"
+
+#: loggers/class-plugin-limit-login-attempts-logger.php:26
+msgctxt "Logger: Plugin Limit Login Attempts"
+msgid "Logs failed login attempts, lockouts, and configuration changes made in the plugin Limit Login Attempts"
+msgstr "Înregistrează încercările de autentificare eșuate, blocările și modificările la configurare din modulul Limit Login Attempts"
+
+#. translators: %d number of minutes.
+#: loggers/class-plugin-limit-login-attempts-logger.php:227
+msgctxt "Logger: Plugin Limit Login Attempts"
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d minut"
+msgstr[1] "%d minute"
+msgstr[2] "%d de minute"
+
+#. translators: %d number of hours.
+#: loggers/class-plugin-limit-login-attempts-logger.php:221
+msgctxt "Logger: Plugin Limit Login Attempts"
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "o oră"
+msgstr[1] "%d ore"
+msgstr[2] "%d de ore"
+
+#. translators: 1: number of login attempts, 2: number of lockouts, 3: IP that
+#. caused lockout.
+#: loggers/class-plugin-limit-login-attempts-logger.php:211
+msgctxt "Logger: Plugin Limit Login Attempts"
+msgid "%1$d failed login attempts (%2$d lockout(s)) from IP: %3$s"
+msgstr "%1$d încercări de autentificare eșuate (%2$d blocări) de la IP-ul: %3$s"
+
+#: loggers/class-plugin-limit-login-attempts-logger.php:31
+msgctxt "Logger: Plugin Limit Login Attempts"
+msgid "Locked out after too many failed login attempts"
+msgstr "Blocat după prea multe încercări de autentificare eșuate"
+
+#: loggers/class-options-logger.php:520
+msgid "&hellip;"
+msgstr "…"
+
+#: loggers/class-options-logger.php:628 loggers/class-options-logger.php:654
+#: loggers/class-options-logger.php:684 loggers/class-options-logger.php:694
+msgid "Your latest posts"
+msgstr "Ultimele tale articole"
+
+#: inc/services/class-network-menu-items.php:127
+msgctxt "Admin bar name"
+msgid "View History"
+msgstr "Vezi istoricul"
+
+#: inc/services/class-network-menu-items.php:72
+msgctxt "Admin bar network name"
+msgid "View History"
+msgstr "Vezi istoricul"
+
+#: loggers/class-user-logger.php:1429
+msgctxt "User logger"
+msgid "Password"
+msgstr "Parolă"
+
+#: loggers/class-user-logger.php:1435
+msgctxt "User logger"
+msgid "Role"
+msgstr "Rol"
+
+#: loggers/class-user-logger.php:1365 loggers/class-user-logger.php:1438
+msgctxt "User logger"
+msgid "Website"
+msgstr "Site web"
+
+#: loggers/class-user-logger.php:1359
+msgctxt "User logger"
+msgid "Display name"
+msgstr "Nume de afișat"
+
+#: loggers/class-user-logger.php:1362
+msgctxt "User logger"
+msgid "Email"
+msgstr "Email"
+
+#: loggers/class-user-logger.php:1326
+msgctxt "User logger"
+msgid "Visual editor"
+msgstr "Editor vizual"
+
+#: loggers/class-user-logger.php:1368
+msgctxt "User logger"
+msgid "Description"
+msgstr "Descriere"
+
+#: loggers/class-user-logger.php:1356
+msgctxt "User logger"
+msgid "Nickname"
+msgstr "Poreclă"
+
+#: loggers/class-user-logger.php:1353 loggers/class-user-logger.php:1437
+msgctxt "User logger"
+msgid "Last name"
+msgstr "Nume"
+
+#: loggers/class-user-logger.php:1350 loggers/class-user-logger.php:1436
+msgctxt "User logger"
+msgid "First name"
+msgstr "Prenume"
+
+#: loggers/class-user-logger.php:1374
+msgctxt "User logger"
+msgid "Yahoo IM"
+msgstr "Yahoo IM"
+
+#: loggers/class-user-logger.php:1371
+msgctxt "User logger"
+msgid "AIM"
+msgstr "AIM"
+
+#: loggers/class-user-logger.php:1335
+msgctxt "User logger"
+msgid "Keyboard shortcuts"
+msgstr "Scurtături tastatură"
+
+#: loggers/class-user-logger.php:1430
+msgctxt "User logger"
+msgid "Changed"
+msgstr "Modificat"
+
+#: loggers/class-user-logger.php:1377
+msgctxt "User logger"
+msgid "Jabber / Google Talk "
+msgstr "Jabber/Google Talk "
+
+#: loggers/class-user-logger.php:1332
+msgctxt "User logger"
+msgid "Colour scheme"
+msgstr "Schemă de culori"
+
+#: loggers/class-user-logger.php:1042
+msgid "Created user <a href=\"{edit_profile_link}\">{created_user_login} ({created_user_email})</a> with role {created_user_role}"
+msgstr "Am creat utilizatorul <a href=\"{edit_profile_link}\">{created_user_login} ({created_user_email})</a> cu rolul {created_user_role}"
+
+#: loggers/class-plugin-enable-media-replace-logger.php:25
+msgctxt "PluginUserSwitchingLogger"
+msgid "Using plugin Enable Media Replace"
+msgstr "Folosind modulul Enable Media Replace"
+
+#: loggers/class-plugin-user-switching-logger.php:26
+msgctxt "PluginUserSwitchingLogger"
+msgid "Using plugin User Switching"
+msgstr "Folosind modulul User Switching"
+
+#. translators: 1 is a link to the support forum.
+#: dropins/class-sidebar-dropin.php:65
+msgctxt "Sidebar box"
+msgid "<a href=\"%1$s\">Visit the support forum</a> if you need help or have questions."
+msgstr "Dacă ai nevoie de ajutor sau ai întrebări, <a href=\"%1$s\">vizitează forumul pentru suport</a>."
+
+#: loggers/class-user-logger.php:51
+msgid "Failed to login with username \"{failed_username}\" (username does not exist)"
+msgstr "Autentificarea cu numele de utilizator „{failed_username}” a eșuat (numele de utilizator nu există)"
+
+#: loggers/class-user-logger.php:47
+msgid "Failed to login with username \"{login}\" (incorrect password entered)"
+msgstr "Autentificarea cu numele de utilizator „{login}” a eșuat (parola introdusă nu este corectă)"
+
+#: inc/services/class-message-control-settings-page-teaser.php:205
+#: loggers/class-user-logger.php:44
+msgid "Logs user logins, logouts, and failed logins"
+msgstr "Înregistrează autentificările, dezautentificările utilizatorilor și autentificările eșuate"
+
+#: inc/services/class-message-control-settings-page-teaser.php:204
+#: loggers/class-user-logger.php:43
+msgid "User Logger"
+msgstr "Înregistrator utilizatori"
+
+#: loggers/class-categories-logger.php:30
+msgid "Edited term \"{to_term_name}\" in taxonomy \"{to_term_taxonomy}\""
+msgstr "Am editat termenul „{to_term_name}” în taxonomia „{to_term_taxonomy}”"
+
+#: loggers/class-categories-logger.php:29
+msgid "Deleted term \"{term_name}\" from taxonomy \"{term_taxonomy}\""
+msgstr "Am șters termenul „{term_name}” din taxonomia „{term_taxonomy}”"
+
+#: loggers/class-categories-logger.php:28
+msgid "Added term \"{term_name}\" in taxonomy \"{term_taxonomy}\""
+msgstr "Am adăugat termenul „{term_name}” în taxonomia „{term_taxonomy}”"
+
+#: loggers/class-categories-logger.php:25
+msgid "Categories Logger"
+msgstr "Înregistrator categorii"
+
+#. translators: 1: local time string, 2: GMT time string.
+#: loggers/class-logger.php:457
+msgid "%1$s local time %3$s (%2$s GMT time)"
+msgstr "%1$s ora locală %3$s (%2$s ora GMT)"
+
+#: loggers/class-user-logger.php:67
+msgid "Reset their password"
+msgstr "Resetează parolele lor"
+
+#: dropins/class-rss-dropin.php:87
+#: inc/services/class-email-report-service.php:1208
+#: inc/services/class-message-control-settings-page-teaser.php:153
+msgid "Enable"
+msgstr "Activează"
+
+#: loggers/class-core-updates-logger.php:26
+msgid "WordPress database version updated to {new_version} from {prev_version}"
+msgstr "Am actualizat versiunea bazei de date WordPress de la {prev_version} la {new_version}"
+
+#: dropins/class-import-dropin.php:489
+#: templates/email-summary-report-text.php:287
+#: templates/email-summary-report-text.php:294
+#: templates/email-summary-report.php:608
+#: templates/email-summary-report.php:636 build/index.js:22
+msgid "Users"
+msgstr "Utilizatori"
+
+#. Author URI of the plugin
+#: index.php
+msgid "https://simple-history.com/"
+msgstr "https://simple-history.com/"
+
+#. Author of the plugin
+#: index.php
+msgid "Pär Thernström"
+msgstr "Pär Thernström"
+
+#. Plugin URI of the plugin
+#: index.php
+msgid "https://simple-history.com"
+msgstr "https://simple-history.com"
+
+#: inc/services/class-history-insights-sidebar-service.php:280
+msgctxt "stats: date in rows per day chart"
+msgid "M j"
+msgstr "j M"
+
+#: loggers/class-post-logger.php:1920
+msgid "Author"
+msgstr "Autor"
+
+#: loggers/class-post-logger.php:1949
+msgid "Template"
+msgstr "Șablon"
+
+#: loggers/class-post-logger.php:1867 loggers/class-post-logger.php:2012
+#: loggers/class-post-logger.php:2122
+msgid "Content"
+msgstr "Conținut"
+
+#: loggers/class-post-logger.php:1995
+msgid "Custom fields"
+msgstr "Câmpuri personalizate"
+
+#: loggers/class-post-logger.php:1899
+msgid "Comment status"
+msgstr "Stare comentariu"
+
+#: loggers/class-media-logger.php:556 loggers/class-post-logger.php:1853
+msgid "Title"
+msgstr "Titlu"
+
+#: inc/channels/class-channel.php:131
+#: inc/services/class-alerts-settings-page-teaser.php:219
+#: inc/services/class-alerts-settings-page-teaser.php:250
+#: inc/services/class-channels-settings-page.php:153
+#: inc/services/class-channels-settings-page.php:282
+#: inc/services/class-message-control-settings-page-teaser.php:136
+#: inc/services/class-message-control-settings-page-teaser.php:158
+#: loggers/class-post-logger.php:1879 loggers/class-post-logger.php:2130
+msgid "Status"
+msgstr "Stare"
+
+#: loggers/class-comments-logger.php:713
+msgid "Pending"
+msgstr "În așteptare"
+
+#: loggers/class-theme-logger.php:647
+msgid "Section"
+msgstr "Secțiune"
+
+#: loggers/class-user-logger.php:55
+msgid "Logged in"
+msgstr "Autentificat"
+
+#: loggers/class-comments-logger.php:709
+#: templates/email-summary-report-text.php:267
+#: templates/email-summary-report.php:557
+msgid "Spam"
+msgstr "Spam"
+
+#: loggers/class-comments-logger.php:711
+#: templates/email-summary-report-text.php:266
+#: templates/email-summary-report.php:551
+msgid "Approved"
+msgstr "Aprobat"
+
+#: inc/class-log-initiators.php:78 inc/class-log-initiators.php:100
+#: loggers/class-logger.php:312 build/index-admin-bar.js:1 build/index.js:10
+msgid "Anonymous web user"
+msgstr "Utilizator web anonim"
+
+#: loggers/class-options-logger.php:616 loggers/class-options-logger.php:627
+#: loggers/class-options-logger.php:878 loggers/class-options-logger.php:1123
+#: loggers/class-options-logger.php:1162 loggers/class-options-logger.php:1363
+#: loggers/class-theme-logger.php:659
+msgid "New value"
+msgstr "Valoare nouă"
+
+#: loggers/class-options-logger.php:641 loggers/class-options-logger.php:653
+#: loggers/class-options-logger.php:870 loggers/class-options-logger.php:1129
+#: loggers/class-options-logger.php:1168 loggers/class-options-logger.php:1369
+#: loggers/class-theme-logger.php:666
+msgid "Old value"
+msgstr "Valoare veche"
+
+#: inc/services/class-abilities-service.php:926
+#: loggers/class-post-logger.php:1889
+msgid "Permalink"
+msgstr "Legătură permanentă"
+
+#. translators: %s last modified date and time in human time diff-format
+#: inc/class-events-stats.php:729 loggers/class-logger.php:443
+msgid "%1$s ago"
+msgstr "Acum %1$s"
+
+#: loggers/class-comments-logger.php:232
+msgctxt "Comments logger: search"
+msgid "Trashed comments"
+msgstr "Comentarii aruncate la gunoi"
+
+#: loggers/class-comments-logger.php:217
+msgctxt "Comments logger: search"
+msgid "Approved comments"
+msgstr "Comentarii aprobate"
+
+#: loggers/class-core-updates-logger.php:34
+msgctxt "User logger: search"
+msgid "WordPress core updates"
+msgstr "Actualizări nucleu WordPress"
+
+#: loggers/class-core-updates-logger.php:32
+msgctxt "User logger: search"
+msgid "WordPress Core"
+msgstr "Nucleu WordPress"
+
+#: loggers/class-comments-logger.php:671
+msgctxt "comments logger - detailed output content"
+msgid "Comment"
+msgstr "Comentariu"
+
+#: loggers/class-comments-logger.php:654 loggers/class-comments-logger.php:662
+msgctxt "comments logger - detailed output content"
+msgid "Content"
+msgstr "Conținut"
+
+#: loggers/class-comments-logger.php:653 loggers/class-comments-logger.php:661
+#: loggers/class-comments-logger.php:670
+msgctxt "comments logger - detailed output email"
+msgid "Email"
+msgstr "Email"
+
+#: loggers/class-comments-logger.php:652 loggers/class-comments-logger.php:660
+#: loggers/class-comments-logger.php:669
+msgctxt "comments logger - detailed output author"
+msgid "Name"
+msgstr "Nume"
+
+#: loggers/class-comments-logger.php:651 loggers/class-comments-logger.php:659
+#: loggers/class-comments-logger.php:668
+msgctxt "comments logger - detailed output comment status"
+msgid "Status"
+msgstr "Stare"
+
+#: loggers/class-comments-logger.php:242
+msgctxt "Comments logger: search"
+msgid "Deleted comments"
+msgstr "Comentarii șterse"
+
+#: loggers/class-media-logger.php:47
+msgctxt "Media logger: search"
+msgid "Media"
+msgstr "Media"
+
+#: loggers/class-export-logger.php:31
+msgctxt "Export logger: search"
+msgid "Created exports"
+msgstr "Exporturi create"
+
+#: loggers/class-export-logger.php:29
+msgctxt "Export logger: search"
+msgid "Export"
+msgstr "Exportă"
+
+#: loggers/class-menu-logger.php:50
+msgctxt "Menu updates logger: search"
+msgid "Deleted menus"
+msgstr "Meniuri șterse"
+
+#: loggers/class-menu-logger.php:45
+msgctxt "Menu updates logger: search"
+msgid "Edited menus"
+msgstr "Meniuri editate"
+
+#: loggers/class-menu-logger.php:42
+msgctxt "Menu updates logger: search"
+msgid "Created menus"
+msgstr "Meniuri create"
+
+#: loggers/class-menu-logger.php:39
+msgctxt "Menu logger: search"
+msgid "Menus"
+msgstr "Meniuri"
+
+#: loggers/class-plugin-logger.php:181
+msgctxt "Plugin logger: search"
+msgid "Installed plugins"
+msgstr "Module instalate"
+
+#: loggers/class-plugin-logger.php:177
+msgctxt "Plugin logger: search"
+msgid "Deactivated plugins"
+msgstr "Module dezactivate"
+
+#: loggers/class-plugin-logger.php:174
+msgctxt "Plugin logger: search"
+msgid "Activated plugins"
+msgstr "Module activate"
+
+#: loggers/class-plugin-logger.php:172
+msgctxt "Plugin logger: search"
+msgid "All plugin activity"
+msgstr "Toată activitățile pentru module"
+
+#: loggers/class-plugin-logger.php:171
+msgctxt "Plugin logger: search"
+msgid "Plugins"
+msgstr "Module"
+
+#: loggers/class-plugin-logger.php:95
+msgctxt "Plugin failed to install"
+msgid "Failed to install plugin \"{plugin_name}\""
+msgstr "Instalarea modulului „{plugin_name}” a eșuat"
+
+#: loggers/class-options-logger.php:32
+msgctxt "Options logger: search"
+msgid "Options"
+msgstr "Opțiuni"
+
+#: loggers/class-plugin-logger.php:1572
+msgctxt "plugin logger - detailed output url"
+msgid "URL"
+msgstr "URL"
+
+#: loggers/class-plugin-logger.php:1571
+msgctxt "plugin logger - detailed output author"
+msgid "Author"
+msgstr "Autor"
+
+#: loggers/class-plugin-logger.php:1570
+msgctxt "plugin logger - detailed output version"
+msgid "Version"
+msgstr "Versiune"
+
+#: loggers/class-plugin-logger.php:1569
+msgctxt "plugin logger - detailed output install source"
+msgid "Source file name"
+msgstr "Nume fișier sursă"
+
+#: loggers/class-plugin-logger.php:1568
+msgctxt "plugin logger - detailed output install source"
+msgid "Source"
+msgstr "Sursă"
+
+#: loggers/class-plugin-logger.php:1567
+msgctxt "plugin logger - detailed output"
+msgid "Description"
+msgstr "Descriere"
+
+#: loggers/class-plugin-logger.php:707
+msgid "You don't have access to this page."
+msgstr "Nu ai acces la această pagină."
+
+#: loggers/class-plugin-logger.php:197
+msgctxt "Plugin logger: search"
+msgid "Deleted plugins"
+msgstr "Module șterse"
+
+#: loggers/class-plugin-logger.php:187
+msgctxt "Plugin logger: search"
+msgid "Updated plugins"
+msgstr "Module actualizate"
+
+#: loggers/class-plugin-logger.php:184
+msgctxt "Plugin logger: search"
+msgid "Failed plugin installs"
+msgstr "Instalări de module eșuate"
+
+#: loggers/class-plugin-logger.php:193
+msgctxt "Plugin logger: search"
+msgid "Failed plugin updates"
+msgstr "Actualizări de module eșuate"
+
+#: loggers/class-post-logger.php:92
+msgctxt "Post logger: search"
+msgid "Posts deleted"
+msgstr "Articole șterse"
+
+#: loggers/class-post-logger.php:91
+msgctxt "Post logger: search"
+msgid "Posts trashed"
+msgstr "Articole aruncate la gunoi"
+
+#: loggers/class-post-logger.php:90
+msgctxt "Post logger: search"
+msgid "Posts updated"
+msgstr "Articole actualizate"
+
+#: loggers/class-post-logger.php:89
+msgctxt "Post logger: search"
+msgid "Posts created"
+msgstr "Articole create"
+
+#: inc/class-helpers.php:2587 loggers/class-post-logger.php:87
+msgctxt "Post logger: search"
+msgid "All posts & pages activity"
+msgstr "Toate activitățile pentru articole și pagini"
+
+#: loggers/class-post-logger.php:86
+msgctxt "Post logger: search"
+msgid "Posts & Pages"
+msgstr "Articole și pagini"
+
+#: loggers/class-post-logger.php:1884
+msgid "Publish date"
+msgstr "Data publicării"
+
+#: loggers/class-post-logger.php:93
+msgctxt "Post logger: search"
+msgid "Posts restored"
+msgstr "Articole restaurate"
+
+#: loggers/class-theme-logger.php:102
+msgctxt "Theme logger: search"
+msgid "Edited widgets"
+msgstr "Piese editate"
+
+#: loggers/class-theme-logger.php:96
+msgctxt "Theme logger: search"
+msgid "Removed widgets"
+msgstr "Piese înlăturate"
+
+#: loggers/class-theme-logger.php:93
+msgctxt "Theme logger: search"
+msgid "Added widgets"
+msgstr "Piese adăugate"
+
+#: loggers/class-theme-logger.php:74
+msgctxt "Theme logger: search"
+msgid "All theme activity"
+msgstr "Toată activitățile pentru temă"
+
+#: loggers/class-theme-logger.php:73
+msgctxt "Theme logger: search"
+msgid "Themes & Widgets"
+msgstr "Teme și piese"
+
+#: loggers/class-theme-logger.php:87
+msgctxt "Theme logger: search"
+msgid "Switched themes"
+msgstr "Teme comutate"
+
+#: loggers/class-user-logger.php:130
+msgctxt "User logger: search"
+msgid "Users"
+msgstr "Utilizatori"
+
+#: loggers/class-user-logger.php:131
+msgctxt "User logger: search"
+msgid "All user activity"
+msgstr "Toată activitățile pentru utilizatori"
+
+#. translators: %1$s is a link to the repo, %2$s is the repo name.
+#: loggers/class-plugin-logger.php:747
+msgid "Viewing <code>readme</code> from repository <code><a target=\"_blank\" href=\"%1$s\">%2$s</a></code>."
+msgstr "Vizualizare <code>readme</code> din depozit <code><a target=\"_blank\" href=\"%1$s\">%2$s</a></code>."
+
+#: inc/class-log-initiators.php:81 inc/class-log-initiators.php:103
+#: loggers/class-logger.php:320
+msgctxt "Event header output, when initiator is unknown"
+msgid "Other"
+msgstr "Altul"
+
+#: loggers/class-logger.php:275
+msgctxt "header output when initiator is the currently logged in user"
+msgid "You"
+msgstr "Tu"
+
+#: loggers/class-export-logger.php:25
+msgid "Created XML export"
+msgstr "Export XML creat"
+
+#: loggers/class-plugin-logger.php:1553
+msgid "Uploaded ZIP archive"
+msgstr "Arhivă ZIP încărcată"
+
+#: loggers/class-user-logger.php:161
+msgctxt "User logger: search"
+msgid "User deletions"
+msgstr "Ștergeri de utilizatori"
+
+#: loggers/class-user-logger.php:152
+msgctxt "User logger: search"
+msgid "Created users"
+msgstr "Utilizatori creați"
+
+#: loggers/class-comments-logger.php:227
+msgctxt "Comments logger: search"
+msgid "Comments status changed to spam"
+msgstr "Am schimbat starea comentariilor în spam"
+
+#: loggers/class-comments-logger.php:222
+msgctxt "Comments logger: search"
+msgid "Held comments"
+msgstr "Comentarii păstrate"
+
+#: loggers/class-comments-logger.php:237
+msgctxt "Comments logger: search"
+msgid "Untrashed comments"
+msgstr "Comentarii nearuncate la gunoi"
+
+#. translators: 1: user id, 2: user email address, 3: user account name.
+#: inc/class-log-initiators.php:67 loggers/class-logger.php:288
+msgid "Deleted user (had id %1$s, email %2$s, login %3$s)"
+msgstr "Am șters utilizatorul (ID %1$s, email %2$s, autentificare %3$s)"
+
+#: loggers/class-export-logger.php:22
+msgid "Logs updates to WordPress export"
+msgstr "Înregistrează actualizările la exportul WordPress"
+
+#: loggers/class-export-logger.php:21
+msgid "Export Logger"
+msgstr "Înregistrator de exporturi"
+
+#: loggers/class-core-updates-logger.php:23
+msgid "Updated WordPress to {new_version} from {prev_version}"
+msgstr "WordPress a fost actualizat de la {prev_version} la {new_version}"
+
+#: loggers/class-core-updates-logger.php:24
+msgid "WordPress auto-updated to {new_version} from {prev_version}"
+msgstr "WordPress a fost actualizat automat de la {prev_version} la {new_version}"
+
+#: loggers/class-media-logger.php:426
+msgid "Uploaded {post_type} <a href=\"{edit_link}\">\"{attachment_title}\"</a>"
+msgstr "Am încărcat {post_type} <a href=\"{edit_link}\">{attachment_title}</a>"
+
+#: loggers/class-media-logger.php:404
+msgid "Edited attachment <a href=\"{edit_link}\">\"{attachment_title}\"</a>"
+msgstr "Am editat atașamentul <a href=\"{edit_link}\">{attachment_title}</a>"
+
+#: loggers/class-media-logger.php:57
+msgctxt "Media logger: search"
+msgid "Deleted media"
+msgstr "Am șters elementele Media"
+
+#: loggers/class-media-logger.php:53
+msgctxt "Media logger: search"
+msgid "Updated media"
+msgstr "Am actualizat elementele Media"
+
+#: loggers/class-media-logger.php:50
+msgctxt "Media logger: search"
+msgid "Added media"
+msgstr "Am adăugat elemente Media"
+
+#: loggers/class-media-logger.php:48
+msgctxt "Media logger: search"
+msgid "All media activity"
+msgstr "Toată activitatea pentru Media"
+
+#: loggers/class-media-logger.php:43
+msgid "Deleted {post_type} \"{attachment_title}\" (\"{attachment_filename}\")"
+msgstr "Am șters {post_type} „{attachment_title}” („{attachment_filename}”)"
+
+#: loggers/class-media-logger.php:40
+msgid "Created {post_type} \"{attachment_title}\""
+msgstr "Am creat {post_type} „{attachment_title}”"
+
+#. translators: Date format for log row header, see http://php.net/date
+#: loggers/class-logger.php:429
+msgid "M j, Y \\a\\t G:i"
+msgstr "j M Y @ G:i"
+
+#: loggers/class-options-logger.php:34
+msgctxt "Options logger: search"
+msgid "Changed options"
+msgstr "Am modificat opțiunile"
+
+#. translators: Number of menu items removed.
+#: loggers/class-menu-logger.php:758
+msgctxt "menu logger"
+msgid "%1$s menu item removed"
+msgid_plural "%1$s menu items removed"
+msgstr[0] "Am înlăturat un element de meniu"
+msgstr[1] "Am înlăturat %1$s elemente de meniu"
+msgstr[2] "Am înlăturat %1$s de elemente de meniu"
+
+#. translators: Number of menu items added.
+#: loggers/class-menu-logger.php:751
+msgctxt "menu logger"
+msgid "%1$s menu item added"
+msgid_plural "%1$s menu items added"
+msgstr[0] "Am adăugat un element de meniu"
+msgstr[1] "Am adăugat %1$s elemente de meniu"
+msgstr[2] "Am adăugat %1$s de elemente de meniu"
+
+#: loggers/class-menu-logger.php:40
+msgctxt "Menu updates logger: search"
+msgid "All menu activity"
+msgstr "Toată activitatea pentru meniuri"
+
+#: loggers/class-menu-logger.php:35
+msgid "Updated menu locations"
+msgstr "Am actualizat locațiile meniurilor"
+
+#: loggers/class-menu-logger.php:34
+msgid "Edited a menu item"
+msgstr "Am editat un element de meniu"
+
+#: loggers/class-menu-logger.php:33
+msgid "Deleted menu \"{menu_name}\""
+msgstr "Am șters meniul „{menu_name}”"
+
+#: loggers/class-menu-logger.php:32
+msgid "Edited menu \"{menu_name}\""
+msgstr "Am editat meniul „{menu_name}”"
+
+#: loggers/class-menu-logger.php:31
+msgid "Created menu \"{menu_name}\""
+msgstr "Am creat meniul „{menu_name}”"
+
+#: loggers/class-plugin-logger.php:138
+msgctxt "Plugin was updated in bulk"
+msgid "Updated plugin \"{plugin_name}\" to {plugin_version} from {plugin_prev_version}"
+msgstr "Am actualizat modulul „{plugin_name}” de la {plugin_prev_version} la {plugin_version}"
+
+#: loggers/class-plugin-logger.php:131
+msgctxt "Plugin files was deleted"
+msgid "Deleted plugin \"{plugin_name}\""
+msgstr "Am șters modulul „{plugin_name}”"
+
+#: loggers/class-plugin-logger.php:101
+msgctxt "Plugin was updated"
+msgid "Updated plugin \"{plugin_name}\" to version {plugin_version} from {plugin_prev_version}"
+msgstr "Am actualizat modulul „{plugin_name}” de la {plugin_prev_version} la versiunea {plugin_version}"
+
+#: loggers/class-plugin-logger.php:89
+msgctxt "Plugin was installed"
+msgid "Installed plugin \"{plugin_name}\""
+msgstr "Am instalat modulul „{plugin_name}”"
+
+#: loggers/class-plugin-logger.php:83
+msgctxt "Plugin was non-silently deactivated by a user"
+msgid "Deactivated plugin \"{plugin_name}\""
+msgstr "Am dezactivat modulul „{plugin_name}”"
+
+#: loggers/class-plugin-logger.php:77
+msgctxt "Plugin was non-silently activated by a user"
+msgid "Activated plugin \"{plugin_name}\""
+msgstr "Am activat modulul „{plugin_name}”"
+
+#: loggers/class-plugin-logger.php:1551
+msgid "WordPress Plugin Repository"
+msgstr "Depozitar de module WordPress"
+
+#: loggers/class-plugin-logger.php:713 loggers/class-plugin-logger.php:718
+msgid "Could not find GitHub repository."
+msgstr "Nu am putut să găsesc depozitarul GitHub."
+
+#: loggers/class-post-logger.php:77
+msgid "Moved {post_type} \"{post_title}\" to the trash"
+msgstr "Am aruncat la gunoi {post_type} „{post_title}”"
+
+#: loggers/class-post-logger.php:76 loggers/class-post-logger.php:1429
+msgid "Deleted {post_type} \"{post_title}\""
+msgstr "Am șters {post_type} „{post_title}”"
+
+#: loggers/class-post-logger.php:75
+msgid "Restored {post_type} \"{post_title}\" from trash"
+msgstr "Am restaurat din La gunoi {post_type} „{post_title}”"
+
+#: loggers/class-post-logger.php:74
+msgid "Updated {post_type} \"{post_title}\""
+msgstr "Am actualizat {post_type} „{post_title}”"
+
+#: loggers/class-post-logger.php:73
+msgid "Created {post_type} \"{post_title}\""
+msgstr "Am creat {post_type} „{post_title}”"
+
+#: loggers/class-post-logger.php:1434
+msgid "Moved {post_type} <a href=\"{edit_link}\">\"{post_title}\"</a> to the trash"
+msgstr "Am aruncat la gunoi {post_type} <a href=\"{edit_link}\">{post_title}</a>"
+
+#: loggers/class-post-logger.php:1431
+msgid "Created {post_type} <a href=\"{edit_link}\">\"{post_title}\"</a>"
+msgstr "Am creat {post_type} <a href=\"{edit_link}\">{post_title}</a>"
+
+#: loggers/class-post-logger.php:1427
+msgid "Updated {post_type} <a href=\"{edit_link}\">\"{post_title}\"</a>"
+msgstr "Am actualizat {post_type} <a href=\"{edit_link}\">{post_title}</a>"
+
+#: loggers/class-theme-logger.php:99
+msgctxt "Theme logger: search"
+msgid "Changed widgets order"
+msgstr "Am schimbat ordinea pieselor"
+
+#: loggers/class-theme-logger.php:90
+msgctxt "Theme logger: search"
+msgid "Changed appearance of themes"
+msgstr "Am schimbat aspectul temelor"
+
+#: loggers/class-theme-logger.php:69
+msgid "Changed settings for the theme custom background"
+msgstr "Am modificat setările pentru fundalul personalizat al temei"
+
+#: loggers/class-theme-logger.php:68
+msgid "Changed widget \"{widget_id_base}\" in sidebar \"{sidebar_id}\""
+msgstr "Am modificat piesa „{widget_id_base}” în bara laterală „{sidebar_id}”"
+
+#: loggers/class-theme-logger.php:67
+msgid "Changed widget order \"{widget_id_base}\" in sidebar \"{sidebar_id}\""
+msgstr "Am schimbat ordinea pieselor „{widget_id_base}” în bara laterală „{sidebar_id}”"
+
+#: loggers/class-theme-logger.php:66
+msgid "Added widget \"{widget_id_base}\" to sidebar \"{sidebar_id}\""
+msgstr "Am adăugat piesa „{widget_id_base}” în bara laterală „{sidebar_id}”"
+
+#: loggers/class-theme-logger.php:65
+msgid "Removed widget \"{widget_id_base}\" from sidebar \"{sidebar_id}\""
+msgstr "Am înlăturat piesa „{widget_id_base}” din bara laterală „{sidebar_id}”"
+
+#: loggers/class-theme-logger.php:64
+msgid "Customized theme appearance \"{setting_id}\""
+msgstr "Am personalizat aspectul temei „{setting_id}”"
+
+#: loggers/class-theme-logger.php:57
+msgid "Switched theme to \"{theme_name}\" from \"{prev_theme_name}\""
+msgstr "Am comutat tema din „{prev_theme_name}” în „{theme_name}”"
+
+#: loggers/class-user-logger.php:149
+msgctxt "User logger: search"
+msgid "User logouts"
+msgstr "Dezautentificări utilizatori"
+
+#: loggers/class-user-logger.php:137
+msgctxt "User logger: search"
+msgid "Failed user logins"
+msgstr "Autentificări utilizatori eșuate"
+
+#: loggers/class-user-logger.php:133
+msgctxt "User logger: search"
+msgid "Successful user logins"
+msgstr "Autentificări utilizatori cu succes"
+
+#: loggers/class-user-logger.php:72
+msgctxt "User destroys other login sessions for themself"
+msgid "Logged out from all other sessions"
+msgstr "Dezautentificat din toate celelalte sesiuni"
+
+#: loggers/class-user-logger.php:66
+msgid "Deleted user {deleted_user_login} ({deleted_user_email})"
+msgstr "Am șters utilizatorul {deleted_user_login} ({deleted_user_email})"
+
+#: loggers/class-user-logger.php:62
+msgid "Created user {created_user_login} ({created_user_email}) with role {created_user_role}"
+msgstr "Am creat utilizatorul {created_user_login} ({created_user_email}) cu rolul {created_user_role}"
+
+#: loggers/class-user-logger.php:58
+msgid "Edited the profile for user \"{edited_user_login}\" ({edited_user_email})"
+msgstr "Am editat profilul pentru utilizatorul „{edited_user_login}” ({edited_user_email})"
+
+#: loggers/class-user-logger.php:57
+msgid "Logged out"
+msgstr "Dezautentificat"
+
+#: loggers/class-user-logger.php:56
+msgid "Unknown user logged in"
+msgstr "Utilizator necunoscut autentificat"
+
+#: loggers/class-theme-logger.php:105
+msgctxt "Theme logger: search"
+msgid "Background of themes changed"
+msgstr "Am schimbat fundalul pentru teme"
+
+#: loggers/class-user-logger.php:77
+msgctxt "User destroys all login sessions for a user"
+msgid "Logged out \"{user_display_name}\" from all sessions"
+msgstr "Am dezautentificat „{user_display_name}” din toate sesiunile"
+
+#: loggers/class-user-logger.php:1024
+msgid "Edited the profile for user <a href=\"{edit_profile_link}\">{edited_user_login} ({edited_user_email})</a>"
+msgstr "Am editat profilul pentru utilizatorul <a href=\"{edit_profile_link}\">{edited_user_login} ({edited_user_email})</a>"
+
+#: loggers/class-user-logger.php:1018
+msgid "Edited your profile"
+msgstr "Am editat profilul tău"
+
+#: loggers/class-user-logger.php:1012
+msgid "Edited <a href=\"{edit_profile_link}\">their profile</a>"
+msgstr "Am editat <a href=\"{edit_profile_link}\">profilurile lor</a>"
+
+#: loggers/class-user-logger.php:1010
+msgid "Edited <a href=\"{edit_profile_link}\">your profile</a>"
+msgstr "Am editat <a href=\"{edit_profile_link}\">profilul tău</a>"
+
+#: loggers/class-user-logger.php:155
+msgctxt "User logger: search"
+msgid "User profile updates"
+msgstr "Actualizări la profilurile utilizatorilor"
+
+#. translators: %s is a user display name.
+#: inc/services/class-post-history-column.php:218
+msgid "by %s"
+msgstr "de %s"
+
+#: loggers/class-plugin-logger.php:1490
+msgctxt "plugin logger: plugin info thickbox title"
+msgid "Changelog"
+msgstr "Istoric modificări"
+
+#: loggers/class-plugin-logger.php:1482 loggers/class-plugin-logger.php:1498
+msgctxt "plugin logger: plugin info thickbox title view all info"
+msgid "Plugin info"
+msgstr "Informații despre modul"
+
+#: inc/class-helpers.php:1163 inc/services/class-admin-pages.php:175
+#: inc/services/class-plugin-list-link.php:42
+#: inc/services/class-setup-settings-page.php:176
+#: inc/services/class-setup-settings-page.php:177 build/index-admin-bar.js:1
+msgid "Settings"
+msgstr "Setări"
+
+#: dropins/class-rss-dropin.php:98
+#: inc/services/class-channels-settings-page.php:203
+#: inc/services/class-channels-settings-page.php:300
+msgid "Address"
+msgstr "Adresă"
+
+#: loggers/class-user-logger.php:1305 build/index.js:22
+msgid "All users"
+msgstr "Toți utilizatorii"
+
+#: inc/services/class-setup-settings-page.php:300
+msgid "Clear log"
+msgstr "Golește jurnalul"
+
+#: inc/class-stats-view.php:752 templates/email-summary-report-text.php:300
+#: templates/email-summary-report-text.php:305
+#: templates/email-summary-report.php:646
+#: templates/email-summary-report.php:666
+msgid "Plugins"
+msgstr "Module"
+
+#: dropins/class-export-dropin.php:148
+msgctxt "Export dropin: export format"
+msgid "CSV"
+msgstr "CSV"
+
+#: dropins/class-export-dropin.php:162
+msgctxt "Export dropin: export format"
+msgid "JSON"
+msgstr "JSON"
+
+#. translators: %s is the severity level of the log.
+#: dropins/class-rss-dropin.php:375
+msgid "Severity level: %1$s"
+msgstr "Nivel de severitate: %1$s"
+
+#: inc/services/class-setup-settings-page.php:264
+msgid "Show history"
+msgstr "Arată istoricul"
+
+#: loggers/class-logger.php:424
+msgid "Just now"
+msgstr "Chiar acum"
+
+#: inc/class-log-levels.php:59
+msgctxt "Log level in gui"
+msgid "debug"
+msgstr "depanare"
+
+#: inc/class-log-levels.php:55
+msgctxt "Log level in gui"
+msgid "info"
+msgstr "informații"
+
+#: inc/class-log-levels.php:51
+msgctxt "Log level in gui"
+msgid "notice"
+msgstr "notificare"
+
+#: inc/class-log-levels.php:47
+msgctxt "Log level in gui"
+msgid "warning"
+msgstr "avertizare"
+
+#: inc/class-log-levels.php:43
+msgctxt "Log level in gui"
+msgid "error"
+msgstr "eroare"
+
+#: inc/class-log-levels.php:39
+msgctxt "Log level in gui"
+msgid "critical"
+msgstr "critică"
+
+#: inc/class-log-levels.php:35
+msgctxt "Log level in gui"
+msgid "alert"
+msgstr "alertă"
+
+#: inc/class-simple-history.php:1050 build/index-admin-bar.js:1
+#: build/index.js:1 build/index.js:12
+msgid "Loading…"
+msgstr "Încarc..."
+
+#: inc/class-log-levels.php:92 build/index-admin-bar.js:1 build/index.js:1
+msgctxt "Log level in gui"
+msgid "Debug"
+msgstr "Depanare"
+
+#: inc/class-log-levels.php:88 build/index-admin-bar.js:1 build/index.js:1
+msgctxt "Log level in gui"
+msgid "Info"
+msgstr "Informații"
+
+#: inc/class-log-levels.php:84 build/index-admin-bar.js:1 build/index.js:1
+msgctxt "Log level in gui"
+msgid "Notice"
+msgstr "Notificare"
+
+#: inc/class-log-levels.php:80 build/index-admin-bar.js:1 build/index.js:1
+msgctxt "Log level in gui"
+msgid "Warning"
+msgstr "Avertizare"
+
+#: inc/class-log-levels.php:76 build/index-admin-bar.js:1 build/index.js:1
+msgctxt "Log level in gui"
+msgid "Error"
+msgstr "Eroare"
+
+#: inc/class-log-levels.php:72 build/index-admin-bar.js:1 build/index.js:1
+msgctxt "Log level in gui"
+msgid "Critical"
+msgstr "Critică"
+
+#: inc/class-log-levels.php:68 build/index-admin-bar.js:1 build/index.js:1
+msgctxt "Log level in gui"
+msgid "Alert"
+msgstr "Alertă"
+
+#: loggers/class-comments-logger.php:212
+msgctxt "Comments logger: search"
+msgid "Edited comments"
+msgstr "Comentarii editate"
+
+#: loggers/class-comments-logger.php:204
+msgctxt "Comments logger: search"
+msgid "Added comments"
+msgstr "Comentarii adăugate"
+
+#: loggers/class-comments-logger.php:201
+msgctxt "Comments logger: search"
+msgid "Comments"
+msgstr "Comentarii"
+
+#: inc/services/class-setup-settings-page.php:758
+msgid "Cleared database"
+msgstr "Baza de date a fost golită"
+
+#: inc/services/class-admin-pages.php:37
+msgctxt "dashboard menu name"
+msgid "Simple History"
+msgstr "Simple History"
+
+#: dropins/class-rss-dropin.php:629
+msgid "Generate new address"
+msgstr "Generează o adresă nouă"
+
+#. translators: %s blog name
+#: dropins/class-rss-dropin.php:262
+msgid "WordPress History for %s"
+msgstr "Istoric WordPress pentru %s"
+
+#. translators: %s blog name
+#: dropins/class-rss-dropin.php:256
+msgid "History for %s"
+msgstr "Istoric pentru %s"
+
+#: dropins/class-rss-dropin.php:126
+msgid "Created new secret RSS address"
+msgstr "Adresă RSS secretă nouă creată"
+
+#: inc/class-log-levels.php:64 build/index-admin-bar.js:1 build/index.js:1
+msgctxt "Log level in gui"
+msgid "Emergency"
+msgstr "Urgență"
+
+#: inc/class-log-levels.php:31
+msgctxt "Log level in gui"
+msgid "emergency"
+msgstr "urgență"
+
+#: inc/services/class-setup-settings-page.php:515
+msgid "Items in the database are kept forever."
+msgstr "Elementele din baza de date sunt păstrate permanent."
+
+#: dropins/class-export-dropin.php:142
+msgctxt "Export dropin: format"
+msgid "Choose format to export to"
+msgstr "Alege formatul în care faci exportul"
+
+#: dropins/class-export-dropin.php:137
+msgctxt "Export dropin: introtext"
+msgid "The export function will export the full history."
+msgstr "Funcția export va exporta întregul istoric."
+
+#: dropins/class-rss-dropin.php:107
+msgid "Regenerate"
+msgstr "Regenerează"
+
+#: dropins/class-sidebar-dropin.php:40
+msgctxt "Sidebar box"
+msgid "A good review will help new users find this plugin. And it will make the plugin author very happy :)"
+msgstr "O recenzie bună va ajuta alți utilizatori să găsească acest modul. Și îl va face fericit pe autorul modulului :)"
+
+#. translators: 1 is a link to the review page.
+#: dropins/class-sidebar-dropin.php:36
+msgctxt "Sidebar box"
+msgid "If you like Simple History then please <a href=\"%1$s\">give it a nice review over at wordpress.org</a>."
+msgstr "Dacă îți place Simple History, te rog <a href=\"%1$s\">să scrii o recenzie favorabilă pe WordPress.org</a>."
+
+#: dropins/class-sidebar-dropin.php:32
+msgctxt "Sidebar box"
+msgid "Review this plugin if you like it"
+msgstr "Dacă îți place, evaluează acest modul"
+
+#: dropins/class-rss-dropin.php:430
+msgid "Wrong RSS secret"
+msgstr "Secret RSS incorect"
+
+#. translators: %1$s is the number of times this log has been repeated.
+#: dropins/class-rss-dropin.php:397
+msgid "+%1$s occasion"
+msgid_plural "+%1$s occasions"
+msgstr[0] "+ o ocazie"
+msgstr[1] "+ %1$s ocazii"
+msgstr[2] "+ %1$s de ocazii"
+
+#. translators: %1$s is number of similar events.
+#: inc/class-simple-history.php:1044
+msgid "+%1$s similar event"
+msgid_plural "+%1$s similar events"
+msgstr[0] "+ un eveniment similar"
+msgstr[1] "+ %1$s evenimente similare"
+msgstr[2] "+ %1$s de evenimente similare"
+
+#: inc/services/class-setup-settings-page.php:376
+msgid "on the dashboard"
+msgstr "în panoul de control"
+
+#: inc/services/class-setup-settings-page.php:533
+msgid "Clear log now"
+msgstr "Golește jurnalul acum"
+
+#: inc/services/class-scripts-and-templates.php:102
+msgid "Remove all log items?"
+msgstr "Înlături toate elementele din jurnal?"
+
+#. Plugin Name of the plugin
+#: index.php inc/services/class-abilities-service.php:461
+#: inc/services/class-dashboard-widget.php:44
+#: templates/email-summary-report.php:232
+msgid "Simple History"
+msgstr "Simple History"
+
+#: inc/class-simple-history.php:1149
+msgid "This is potentially useful meta data that a logger has saved."
+msgstr "Acestea sunt metadatele posibil utile pe care le-a salvat un înregistrator."
+
+#: inc/class-simple-history.php:1146
+msgid "Context data"
+msgstr "Date în context"
+
+#. translators: %1$s is number of similar events.
+#: inc/class-simple-history.php:1056
+msgid "Showing %1$s more"
+msgstr "Arăt încă %1$s"
+
+#: loggers/class-plugin-user-switching-logger.php:31
+msgctxt "PluginUserSwitchingLogger"
+msgid "Switched back to user \"{user_login_to}\""
+msgstr "Am comutat înapoi la utilizatorul „{user_login_to}”"
+
+#: loggers/class-plugin-user-switching-logger.php:30
+msgctxt "PluginUserSwitchingLogger"
+msgid "Switched back to user \"{user_login_to}\" from user \"{user_login_from}\""
+msgstr "Am comutat înapoi la utilizatorul „{user_login_to}” de la utilizatorul „{user_login_from}”"
+
+#: loggers/class-plugin-user-switching-logger.php:29
+msgctxt "PluginUserSwitchingLogger"
+msgid "Switched to user \"{user_login_to}\" from user \"{user_login_from}\""
+msgstr "Am comutat la utilizatorul „{user_login_to}” de la utilizatorul „{user_login_from}”"
+
+#: loggers/class-plugin-user-switching-logger.php:25
+msgctxt "PluginUserSwitchingLogger"
+msgid "Logs user switches"
+msgstr "Înregistrează comutările de utilizatori"
+
+#: loggers/class-plugin-enable-media-replace-logger.php:28
+msgctxt "PluginEnableMediaReplaceLogger"
+msgid "Replaced attachment \"{prev_attachment_title}\" with new attachment \"{new_attachment_title}\""
+msgstr "Am înlocuit atașamentul „{prev_attachment_title}” cu atașamentul nou „{new_attachment_title}”"
+
+#: loggers/class-plugin-user-switching-logger.php:24
+msgctxt "PluginUserSwitchingLogger"
+msgid "Plugin: User Switching Logger"
+msgstr "Modul: înregistrator User Switching"
+
+#: loggers/class-plugin-enable-media-replace-logger.php:23
+msgctxt "PluginEnableMediaReplaceLogger"
+msgid "Plugin: Enable Media Replace Logger"
+msgstr "Modul: înregistrator Enable Media Replace"
+
+#: loggers/class-comments-logger.php:38
+msgctxt "A comment was added to the database by a logged in user"
+msgid "Added a comment to {comment_post_type} \"{comment_post_title}\""
+msgstr "Am adăugat un comentariu la {comment_post_type} „{comment_post_title}”"
+
+#: loggers/class-comments-logger.php:32
+msgctxt "A comment was added to the database by a non-logged in internet user"
+msgid "Added a comment to {comment_post_type} \"{comment_post_title}\""
+msgstr "Am adăugat un comentariu la {comment_post_type} „{comment_post_title}”"
+
+#: loggers/class-comments-logger.php:56
+msgctxt "A comment was marked as spam"
+msgid "Marked a comment to post \"{comment_post_title}\" as spam"
+msgstr "Am marcat ca spam un comentariu la articolul „{comment_post_title}”"
+
+#: loggers/class-comments-logger.php:87
+msgctxt "A trackback was added to the database by a non-logged in internet user"
+msgid "Added a trackback to {comment_post_type} \"{comment_post_title}\""
+msgstr "Am adăugat un trackback la {comment_post_type} „{comment_post_title}”"
+
+#: loggers/class-comments-logger.php:93
+msgctxt "A trackback was added to the database by a logged in user"
+msgid "Added a trackback to {comment_post_type} \"{comment_post_title}\""
+msgstr "Am adăugat un trackback la {comment_post_type} „{comment_post_title}”"
+
+#: loggers/class-comments-logger.php:99
+msgctxt "A trackback was approved"
+msgid "Approved a trackback to \"{comment_post_title}\" by {comment_author} ({comment_author_email})"
+msgstr "Am aprobat un trackback la „{comment_post_title}” de {comment_author} ({comment_author_email})"
+
+#: loggers/class-comments-logger.php:105
+msgctxt "A trackback was was unapproved"
+msgid "Unapproved a trackback to \"{comment_post_title}\" by {comment_author} ({comment_author_email})"
+msgstr "Am anulat aprobarea unui trackback la „{comment_post_title}” de {comment_author} ({comment_author_email})"
+
+#: loggers/class-comments-logger.php:50
+msgctxt "A comment was was unapproved"
+msgid "Unapproved a comment to \"{comment_post_title}\" by {comment_author} ({comment_author_email})"
+msgstr "Am anulat aprobarea unui comentariu la „{comment_post_title}” de {comment_author} ({comment_author_email})"
+
+#: loggers/class-comments-logger.php:44
+msgctxt "A comment was approved"
+msgid "Approved a comment to \"{comment_post_title}\" by {comment_author} ({comment_author_email})"
+msgstr "Am aprobat un comentariu la „{comment_post_title}” de {comment_author} ({comment_author_email})"
+
+#: loggers/class-comments-logger.php:62
+msgctxt "A comment was marked moved to the trash"
+msgid "Trashed a comment to \"{comment_post_title}\" by {comment_author} ({comment_author_email})"
+msgstr "Am aruncat la gunoi un comentariu la „{comment_post_title}” de {comment_author} ({comment_author_email})"
+
+#: loggers/class-comments-logger.php:68
+msgctxt "A comment was restored from the trash"
+msgid "Restored a comment to \"{comment_post_title}\" by {comment_author} ({comment_author_email}) from the trash"
+msgstr "Am restaurat din La gunoi un comentariu la „{comment_post_title}” de {comment_author} ({comment_author_email})"
+
+#: loggers/class-comments-logger.php:74
+msgctxt "A comment was deleted"
+msgid "Deleted a comment to \"{comment_post_title}\" by {comment_author} ({comment_author_email})"
+msgstr "Am șters un comentariu la „{comment_post_title}” de {comment_author} ({comment_author_email})"
+
+#: loggers/class-comments-logger.php:80
+msgctxt "A comment was edited"
+msgid "Edited a comment to \"{comment_post_title}\" by {comment_author} ({comment_author_email})"
+msgstr "Am editat un comentariu la „{comment_post_title}” de {comment_author} ({comment_author_email})"
+
+#: loggers/class-comments-logger.php:111
+msgctxt "A trackback was marked as spam"
+msgid "Marked a trackback to post \"{comment_post_title}\" as spam"
+msgstr "Am marcat ca spam un trackback la articolul „{comment_post_title}”"
+
+#: loggers/class-comments-logger.php:117
+msgctxt "A trackback was marked moved to the trash"
+msgid "Trashed a trackback to \"{comment_post_title}\" by {comment_author} ({comment_author_email})"
+msgstr "Am aruncat la gunoi un trackback la „{comment_post_title}” de {comment_author} ({comment_author_email})"
+
+#: loggers/class-comments-logger.php:123
+msgctxt "A trackback was restored from the trash"
+msgid "Restored a trackback to \"{comment_post_title}\" by {comment_author} ({comment_author_email}) from the trash"
+msgstr "Am restaurat din La gunoi un trackback la „{comment_post_title}” de {comment_author} ({comment_author_email})"
+
+#: loggers/class-comments-logger.php:202
+msgctxt "Comments logger: search"
+msgid "All comments activity"
+msgstr "Toată activitatea pentru comentarii"
+
+#: loggers/class-comments-logger.php:190
+msgctxt "A pingback was edited"
+msgid "Edited a pingback to \"{comment_post_title}\" by {comment_author} ({comment_author_email})"
+msgstr "Am editat un pingback la „{comment_post_title}” de {comment_author} ({comment_author_email})"
+
+#: loggers/class-comments-logger.php:184
+msgctxt "A pingback was deleted"
+msgid "Deleted a pingback to \"{comment_post_title}\" by {comment_author} ({comment_author_email})"
+msgstr "Am șters un pingback la „{comment_post_title}” de {comment_author} ({comment_author_email})"
+
+#: loggers/class-comments-logger.php:178
+msgctxt "A pingback was restored from the trash"
+msgid "Restored a pingback to \"{comment_post_title}\" by {comment_author} ({comment_author_email}) from the trash"
+msgstr "Am restaurat din La gunoi un pingback la „{comment_post_title}” de {comment_author} ({comment_author_email})"
+
+#: loggers/class-comments-logger.php:172
+msgctxt "A pingback was marked moved to the trash"
+msgid "Trashed a pingback to \"{comment_post_title}\" by {comment_author} ({comment_author_email})"
+msgstr "Am aruncat la gunoi un pingback la „{comment_post_title}” de {comment_author} ({comment_author_email})"
+
+#: loggers/class-comments-logger.php:166
+msgctxt "A pingback was marked as spam"
+msgid "Marked a pingback to post \"{comment_post_title}\" as spam"
+msgstr "Am marcat ca spam un pingback la articolul „{comment_post_title}”"
+
+#: loggers/class-comments-logger.php:160
+msgctxt "A pingback was was unapproved"
+msgid "Unapproved a pingback to \"{comment_post_title}\" by \"{comment_author}\" ({comment_author_email})"
+msgstr "Am anulat aprobarea unui pingback la „{comment_post_title}” de {comment_author} ({comment_author_email})"
+
+#: loggers/class-comments-logger.php:154
+msgctxt "A pingback was approved"
+msgid "Approved a pingback to \"{comment_post_title}\" by \"{comment_author}\"\" ({comment_author_email})"
+msgstr "Am aprobat un pingback la „{comment_post_title}” de {comment_author} ({comment_author_email})"
+
+#: loggers/class-comments-logger.php:148
+msgctxt "A pingback was added to the database by a logged in user"
+msgid "Added a pingback to {comment_post_type} \"{comment_post_title}\""
+msgstr "Am adăugat un pingback la {comment_post_type} „{comment_post_title}”"
+
+#: loggers/class-comments-logger.php:142
+msgctxt "A trackback was added to the database by a non-logged in internet user"
+msgid "Added a pingback to {comment_post_type} \"{comment_post_title}\""
+msgstr "Am adăugat un pingback la {comment_post_type} „{comment_post_title}”"
+
+#: loggers/class-comments-logger.php:135
+msgctxt "A trackback was edited"
+msgid "Edited a trackback to \"{comment_post_title}\" by {comment_author} ({comment_author_email})"
+msgstr "Am editat un trackback la „{comment_post_title}” de {comment_author} ({comment_author_email})"
+
+#: loggers/class-comments-logger.php:129
+msgctxt "A trackback was deleted"
+msgid "Deleted a trackback to \"{comment_post_title}\" by {comment_author} ({comment_author_email})"
+msgstr "Am șters un trackback la „{comment_post_title}” de {comment_author} ({comment_author_email})"
+
+#: dropins/class-export-dropin.php:175
+msgctxt "Export dropin: submit button"
+msgid "Download Export File"
+msgstr "Descarcă fișierul pentru export"
